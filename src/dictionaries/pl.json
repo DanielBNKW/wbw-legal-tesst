@@ -87,5 +87,42 @@
       "title": "Prawo Umów",
       "description": "Sporządzanie, opiniowanie i negocjowanie szerokiego zakresu umów handlowych w celu ochrony interesów naszych klientów."
     }
+  },
+  "team": {
+    "wladyslaw-bienkowski": {
+      "title": "Założyciel i Partner Zarządzający"
+    },
+    "agata-jeszczyna": {
+      "title": "Starszy Prawnik"
+    },
+    "natalia-tymoshenko": {
+      "title": "Prawnik"
+    }
+  },
+  "blog": {
+    "recent-changes-polish-corporate-governance": {
+      "title": "Ostatnie zmiany w polskim ładzie korporacyjnym",
+      "excerpt": "Przegląd najnowszych nowelizacji Kodeksu spółek handlowych i ich wpływu na ład korporacyjny."
+    },
+    "navigating-ma-transactions-poland": {
+      "title": "Poruszanie się po transakcjach M&A w Polsce: Przewodnik prawny",
+      "excerpt": "Kluczowe zagadnienia prawne dla pomyślnego poruszania się po krajobrazie fuzji i przejęć w Polsce."
+    },
+    "employment-law-update-remote-work": {
+      "title": "Aktualizacja prawa pracy: Nowe regulacje dotyczące pracy zdalnej w Polsce",
+      "excerpt": "Zrozumienie nowych ram prawnych dla modeli pracy zdalnej i hybrydowej w Polsce."
+    }
+  },
+  "seo_analyzer": {
+    "page_title": "Analizator SEO AI",
+    "page_subtitle": "Wklej treść swojego wpisu na blogu poniżej, aby uzyskać sugestie dotyczące ulepszeń SEO oparte na AI.",
+    "page_description": "Użyj naszego Analizatora SEO opartego na AI, aby uzyskać natychmiastową informację zwrotną i sugestie dotyczące poprawy rankingu Twojego wpisu na blogu w wyszukiwarkach. Zoptymalizuj swoją treść dla lepszej widoczności.",
+    "placeholder": "Wklej tutaj treść swojego wpisu na blogu...",
+    "button_text": "Analizuj SEO",
+    "button_loading": "Analizowanie...",
+    "results_title": "Sugestie Ulepszeń SEO",
+    "results_subtitle": "Oto sugestie wygenerowane przez AI w celu poprawy SEO Twojej treści.",
+    "error_title": "Analiza nie powiodła się",
+    "error_content": "Nie mogliśmy przeanalizować treści. Proszę spróbować ponownie."
   }
 }

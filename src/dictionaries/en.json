@@ -87,5 +87,42 @@
       "title": "Contract Law",
       "description": "Drafting, reviewing, and negotiating a wide range of commercial contracts to protect our clients' interests."
     }
+  },
+  "team": {
+    "wladyslaw-bienkowski": {
+      "title": "Founder & Managing Partner"
+    },
+    "agata-jeszczyna": {
+      "title": "Senior Associate"
+    },
+    "natalia-tymoshenko": {
+      "title": "Associate"
+    }
+  },
+  "blog": {
+    "recent-changes-polish-corporate-governance": {
+      "title": "Recent Changes in Polish Corporate Governance",
+      "excerpt": "An overview of the latest amendments to the Polish Commercial Companies Code and their impact on corporate governance."
+    },
+    "navigating-ma-transactions-poland": {
+      "title": "Navigating M&A Transactions in Poland: A Legal Guide",
+      "excerpt": "Key legal considerations for successfully navigating the mergers and acquisitions landscape in Poland."
+    },
+    "employment-law-update-remote-work": {
+      "title": "Employment Law Update: New Regulations for Remote Work in Poland",
+      "excerpt": "Understanding the new legal framework for remote and hybrid work models in Poland."
+    }
+  },
+  "seo_analyzer": {
+    "page_title": "AI SEO Analyzer",
+    "page_subtitle": "Paste your blog post content below to get AI-powered SEO improvement suggestions.",
+    "page_description": "Use our AI-powered SEO Analyzer to get instant feedback and suggestions to improve your blog post's search engine ranking. Optimize your content for better visibility.",
+    "placeholder": "Paste your blog post content here...",
+    "button_text": "Analyze SEO",
+    "button_loading": "Analyzing...",
+    "results_title": "SEO Improvement Suggestions",
+    "results_subtitle": "Here are some AI-generated suggestions to improve your content's SEO.",
+    "error_title": "Analysis Failed",
+    "error_content": "We couldn't analyze the content. Please try again."
   }
 }
