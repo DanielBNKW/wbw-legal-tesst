@@ -1,3 +1,100 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "warsaw-skyline-dusk",
+      "description": "Warsaw skyline with the Palace of Culture at dusk",
+      "imageUrl": "https://images.unsplash.com/photo-1695291177629-b368230b00c5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHx3YXJzYXclMjBza3lsaW5lfGVufDB8fHx8MTc2NTgzNzgyMXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "warsaw skyline"
+    },
+    {
+      "id": "modern-office-interior",
+      "description": "A modern and professional law office interior",
+      "imageUrl": "https://images.unsplash.com/photo-1497366811353-6870744d04b2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtb2Rlcm4lMjBvZmZpY2V8ZW58MHx8fHwxNzY1NzU0MjQxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "modern office"
+    },
+    {
+      "id": "team-headshot-wladyslaw",
+      "description": "Professional headshot of Władysław Bieńkowski",
+      "imageUrl": "https://images.unsplash.com/photo-1658249682516-c7789d418978?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxtYWxlJTIwbGF3eWVyfGVufDB8fHx8MTc2NTgzNzgyMXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "male lawyer"
+    },
+    {
+      "id": "team-headshot-agata",
+      "description": "Professional headshot of Agata Jeszczyna",
+      "imageUrl": "https://images.unsplash.com/photo-1736939681295-bb2e6759dddc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8ZmVtYWxlJTIwbGF3eWVyfGVufDB8fHx8MTc2NTgzNzgyMXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "female lawyer"
+    },
+    {
+      "id": "team-headshot-natalia",
+      "description": "Professional headshot of Natalia Tymoshenko",
+      "imageUrl": "https://images.unsplash.com/photo-1580894732444-8ecded7900cd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxwcm9mZXNzaW9uYWwlMjB3b21hbnxlbnwwfHx8fDE3NjU3NzE1ODJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "professional woman"
+    },
+    {
+      "id": "blog-corporate-law",
+      "description": "Image for corporate law blog post",
+      "imageUrl": "https://images.unsplash.com/photo-1606836591695-4d58a73eba1e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxidXNpbmVzcyUyMG1lZXRpbmd8ZW58MHx8fHwxNzY1NzYzNzQ3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "business meeting"
+    },
+    {
+      "id": "blog-ma",
+      "description": "Image for M&A blog post",
+      "imageUrl": "https://images.unsplash.com/photo-1758599543278-32d9d073941e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8aGFuZHNoYWtlJTIwZGVhbHxlbnwwfHx8fDE3NjU3NjA5NTB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "handshake deal"
+    },
+    {
+      "id": "blog-employment-law",
+      "description": "Image for employment law blog post",
+      "imageUrl": "https://images.unsplash.com/photo-1497215728101-856f4ea42174?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxvZmZpY2UlMjB3b3Jrc3BhY2V8ZW58MHx8fHwxNzY1ODE3NTE0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "office workspace"
+    },
+    {
+      "id": "blog-immigration-law",
+      "description": "Image for immigration law blog post",
+      "imageUrl": "https://images.unsplash.com/photo-1655722725332-9925c96dd627?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxwYXNzcG9ydCUyMHN0YW1wc3xlbnwwfHx8fDE3NjU3NDM4MDJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "passport stamps"
+    },
+    {
+      "id": "blog-tax",
+      "description": "Image for tax advisory blog post",
+      "imageUrl": "https://images.unsplash.com/photo-1709880945165-d2208c6ad2ec?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxjYWxjdWxhdG9yJTIwZG9jdW1lbnRzfGVufDB8fHx8MTc2NTgyNjEyOHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "calculator documents"
+    },
+    {
+      "id": "blog-real-estate",
+      "description": "Image for real estate blog post",
+      "imageUrl": "https://images.unsplash.com/photo-1644990192051-e76ef8fff64f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxjaXR5JTIwYXJjaGl0ZWN0dXJlfGVufDB8fHx8MTc2NTc5Nzk2NXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "city architecture"
+    },
+    {
+      "id": "blog-litigation",
+      "description": "Image for litigation blog post",
+      "imageUrl": "https://images.unsplash.com/photo-1741640526314-61dd431631dc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8Y291cnRob3VzZSUyMHN0ZXBzfGVufDB8fHx8MTc2NTgxMzgyNXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "courthouse steps"
+    },
+    {
+      "id": "blog-news",
+      "description": "Image for news blog post",
+      "imageUrl": "https://images.unsplash.com/photo-1576097492152-4687ccd1c6ec?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8bmV3c3BhcGVyJTIwYXJ0aWNsZXxlbnwwfHx8fDE3NjU4MzE3NzF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "newspaper article"
+    },
+    {
+      "id": "warsaw-old-town",
+      "description": "A street in Warsaw's Old Town",
+      "imageUrl": "https://images.unsplash.com/photo-1654674611535-6485b454140f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx3YXJzYXclMjBvbGR8ZW58MHx8fHwxNzY1ODM3ODIxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "warsaw old"
+    },
+    {
+      "id": "team-group-photo",
+      "description": "Group photo of the WBW Legal team",
+      "imageUrl": "https://images.unsplash.com/photo-1603201667141-5a2d4c673378?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxidXNpbmVzcyUyMHRlYW18ZW58MHx8fHwxNzY1ODAyNDc0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "business team"
+    },
+    {
+      "id": "gavel-scales",
+      "description": "A gavel and scales of justice on a desk",
+      "imageUrl": "https://images.unsplash.com/photo-1697237089826-331838962a04?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxsZWdhbCUyMGp1c3RpY2V8ZW58MHx8fHwxNzY1NzQ3NjE0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "legal justice"
+    }
+  ]
 }

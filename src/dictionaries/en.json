@@ -1,0 +1,91 @@
+{
+  "navigation": {
+    "home": "Home",
+    "about": "About Us",
+    "services": "Services",
+    "team": "Team",
+    "blog": "Blog",
+    "contact": "Contact",
+    "seo_analyzer": "SEO Analyzer",
+    "consultation": "Consultation"
+  },
+  "footer": {
+    "tagline": "Expert Legal Solutions in Warsaw – Global Perspective, Local Expertise.",
+    "quick_links": "Quick Links",
+    "copyright": "© 2024 WBW Legal. All rights reserved.",
+    "privacy_policy": "Privacy Policy",
+    "sitemap": "Sitemap"
+  },
+  "home": {
+    "hero": {
+      "title": "Expert Legal Solutions in Warsaw – Global Perspective, Local Expertise",
+      "subtitle": "Ranked in Legal 500 | Trusted by Leading Businesses",
+      "cta_primary": "Contact Us",
+      "cta_secondary": "Our Services"
+    },
+    "about_summary": {
+      "title": "About WBW Legal",
+      "content": "Founded by Władysław Bieńkowski, WBW Legal has established itself as a trusted legal partner in Warsaw. With consecutive rankings in Legal 500, we deliver exceptional legal services across corporate, litigation, and international law. Our team of three dedicated professionals combines deep local knowledge with global perspectives.",
+      "stat1_title": "Legal 500 Ranked",
+      "stat1_desc": "Years: 2019-2024",
+      "stat2_title": "Expert Lawyers",
+      "stat2_desc": "3 dedicated professionals",
+      "stat3_title": "Multilingual Services",
+      "stat3_desc": "PL, EN, RU"
+    },
+    "services_overview": {
+      "title": "Practice Areas",
+      "learn_more": "Learn More"
+    },
+    "team_teaser": {
+      "title": "Meet Our Team",
+      "view_profile": "View Profile"
+    },
+    "news": {
+      "title": "News & Publications",
+      "read_more": "Read More",
+      "view_all": "View All Articles"
+    },
+    "cta_banner": {
+      "title": "Ready to discuss your case?",
+      "text": "Our team is here to help. Contact us today.",
+      "cta": "Schedule Consultation"
+    }
+  },
+  "services": {
+    "page_title": "Comprehensive Legal Services in Warsaw",
+    "page_subtitle": "From corporate structuring to complex litigation, we cover all your legal needs.",
+    "corporate_law": {
+      "title": "Corporate Law",
+      "description": "WBW Legal provides comprehensive corporate law services including company formation, governance, compliance, and regulatory advisory. We assist both Polish and international clients in navigating Poland's corporate legal landscape."
+    },
+    "litigation_arbitration": {
+      "title": "Litigation & Arbitration",
+      "description": "Expert representation in commercial disputes, civil litigation, and alternative dispute resolution including domestic and international arbitration."
+    },
+    "real_estate": {
+      "title": "Real Estate",
+      "description": "Full-service legal support for real estate transactions, including due diligence, acquisitions, leasing, and construction projects."
+    },
+    "employment_law": {
+      "title": "Employment Law",
+      "description": "Advising on all aspects of employment law, from drafting contracts and internal policies to representing clients in labor disputes."
+    },
+    "ma": {
+      "title": "M&A",
+      "description": "Strategic guidance through all stages of mergers and acquisitions, from due diligence and negotiation to post-merger integration."
+    },
+    "tax_advisory": {
+      "title": "Tax Advisory",
+      "description": "Comprehensive tax advisory services, including tax planning, compliance, transfer pricing, and representation in tax disputes."
+    },
+    "immigration_law": {
+      "title": "Immigration Law",
+      "description": "Assistance with work permits, residence permits, and citizenship applications for individuals and corporate clients."
+    },
+    "contract_law": {
+      "title": "Contract Law",
+      "description": "Drafting, reviewing, and negotiating a wide range of commercial contracts to protect our clients' interests."
+    }
+  }
+}

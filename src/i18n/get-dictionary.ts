@@ -1,0 +1,16 @@
+import 'server-only';
+import type { Locale } from '@/i18n';
+
+// We enumerate all dictionaries here for better linting and typescript support
+// We also get the default import for cleaner types
+const dictionaries = {
+  en: () => import('@/dictionaries/en.json').then((module) => module.default),
+  pl: () => import('@/dictionaries/pl.json').then((module) => module.default),
+  ru: () => import('@/dictionaries/ru.json').then((module) => module.default),
+};
+
+export const getDictionary = async (locale: Locale) => {
+  return locale in dictionaries ? dictionaries[locale]() : dictionaries.en();
+};
+
+export type Dictionary = Awaited<ReturnType<typeof getDictionary>>;

@@ -1,0 +1,91 @@
+{
+  "navigation": {
+    "home": "Strona Główna",
+    "about": "O Nas",
+    "services": "Usługi",
+    "team": "Zespół",
+    "blog": "Blog",
+    "contact": "Kontakt",
+    "seo_analyzer": "Analizator SEO",
+    "consultation": "Konsultacja"
+  },
+  "footer": {
+    "tagline": "Ekspertowe Rozwiązania Prawne w Warszawie – Globalna Perspektywa, Lokalna Wiedza.",
+    "quick_links": "Szybkie Linki",
+    "copyright": "© 2024 WBW Legal. Wszelkie prawa zastrzeżone.",
+    "privacy_policy": "Polityka Prywatności",
+    "sitemap": "Mapa Strony"
+  },
+  "home": {
+    "hero": {
+      "title": "Ekspertowe Rozwiązania Prawne w Warszawie – Globalna Perspektywa, Lokalna Wiedza",
+      "subtitle": "Ranking Legal 500 | Zaufanie Liderów Biznesu",
+      "cta_primary": "Skontaktuj się z nami",
+      "cta_secondary": "Nasze usługi"
+    },
+    "about_summary": {
+      "title": "O WBW Legal",
+      "content": "Założona przez Władysława Bieńkowskiego, kancelaria WBW Legal ugruntowała swoją pozycję jako zaufany partner prawny w Warszawie. Dzięki kolejnym wyróżnieniom w rankingu Legal 500, świadczymy wyjątkowe usługi prawne w zakresie prawa korporacyjnego, sporów sądowych i prawa międzynarodowego. Nasz zespół trzech oddanych profesjonalistów łączy głęboką wiedzę lokalną z globalnymi perspektywami.",
+      "stat1_title": "Ranking Legal 500",
+      "stat1_desc": "Lata: 2019-2024",
+      "stat2_title": "Eksperci Prawni",
+      "stat2_desc": "3 oddanych profesjonalistów",
+      "stat3_title": "Obsługa Wielojęzyczna",
+      "stat3_desc": "PL, EN, RU"
+    },
+    "services_overview": {
+      "title": "Obszary Praktyki",
+      "learn_more": "Dowiedz się więcej"
+    },
+    "team_teaser": {
+      "title": "Poznaj Nasz Zespół",
+      "view_profile": "Zobacz profil"
+    },
+    "news": {
+      "title": "Aktualności i Publikacje",
+      "read_more": "Czytaj dalej",
+      "view_all": "Zobacz wszystkie artykuły"
+    },
+    "cta_banner": {
+      "title": "Gotowy na rozmowę o Twojej sprawie?",
+      "text": "Nasz zespół jest tu, aby pomóc. Skontaktuj się z nami już dziś.",
+      "cta": "Umów konsultację"
+    }
+  },
+  "services": {
+    "page_title": "Kompleksowe Usługi Prawne w Warszawie",
+    "page_subtitle": "Od struktur korporacyjnych po złożone spory sądowe, pokrywamy wszystkie Twoje potrzeby prawne.",
+    "corporate_law": {
+      "title": "Prawo Korporacyjne",
+      "description": "WBW Legal świadczy kompleksowe usługi prawa korporacyjnego, w tym zakładanie spółek, ład korporacyjny, compliance i doradztwo regulacyjne. Pomagamy zarówno polskim, jak i międzynarodowym klientom w poruszaniu się po polskim krajobrazie prawnym."
+    },
+    "litigation_arbitration": {
+      "title": "Spory i Arbitraż",
+      "description": "Ekspercka reprezentacja w sporach handlowych, postępowaniach cywilnych oraz alternatywnych metodach rozwiązywania sporów, w tym w arbitrażu krajowym i międzynarodowym."
+    },
+    "real_estate": {
+      "title": "Nieruchomości",
+      "description": "Pełna obsługa prawna transakcji na rynku nieruchomości, w tym badania due diligence, przejęcia, najem oraz projekty budowlane."
+    },
+    "employment_law": {
+      "title": "Prawo Pracy",
+      "description": "Doradztwo we wszystkich aspektach prawa pracy, od tworzenia umów i polityk wewnętrznych po reprezentowanie klientów w sporach pracowniczych."
+    },
+    "ma": {
+      "title": "Fuzje i Przejęcia",
+      "description": "Strategiczne wsparcie na wszystkich etapach fuzji i przejęć, od badania due diligence i negocjacji po integrację po transakcji."
+    },
+    "tax_advisory": {
+      "title": "Doradztwo Podatkowe",
+      "description": "Kompleksowe doradztwo podatkowe, w tym planowanie podatkowe, compliance, ceny transferowe oraz reprezentacja w sporach podatkowych."
+    },
+    "immigration_law": {
+      "title": "Prawo Imigracyjne",
+      "description": "Pomoc w uzyskiwaniu pozwoleń na pracę, pobyt oraz obywatelstwo dla klientów indywidualnych i korporacyjnych."
+    },
+    "contract_law": {
+      "title": "Prawo Umów",
+      "description": "Sporządzanie, opiniowanie i negocjowanie szerokiego zakresu umów handlowych w celu ochrony interesów naszych klientów."
+    }
+  }
+}
