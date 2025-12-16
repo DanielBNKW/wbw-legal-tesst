@@ -53,11 +53,47 @@ export function Header({ lang, dictionary }: { lang: Locale; dictionary: Diction
 
   return (
     <header className="sticky top-0 z-50 w-full border-b bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
-      <div className="container flex h-20 items-center">
-        <div className="mr-4 hidden md:flex">
-          <Logo lang={lang} />
+      <div className="container flex h-20 items-center justify-between">
+        {/* Left side: Logo & Mobile Menu Trigger */}
+        <div className="flex items-center">
+            <div className="md:hidden mr-4">
+              <Sheet>
+                <SheetTrigger asChild>
+                  <Button variant="ghost" size="icon">
+                    <Menu className="h-6 w-6" />
+                    <span className="sr-only">Open Menu</span>
+                  </Button>
+                </SheetTrigger>
+                <SheetContent side="left" className="pr-0">
+                  <div className="flex h-full flex-col p-6">
+                  <Logo lang={lang} />
+                    <nav className="mt-8 flex flex-col space-y-4">
+                      {navLinks.map((link) => (
+                        <Link
+                          key={link.href}
+                          href={link.href}
+                          className="text-lg font-medium transition-colors hover:text-accent"
+                        >
+                          {link.label}
+                        </Link>
+                      ))}
+                    </nav>
+                    <Button asChild className="mt-auto" size="lg">
+                      <Link href={`/${lang}/kontakt`}>
+                        <Briefcase className="mr-2 h-5 w-5" />
+                        {navigation.consultation}
+                      </Link>
+                    </Button>
+                  </div>
+                </SheetContent>
+              </Sheet>
+          </div>
+          <div className="hidden md:flex">
+            <Logo lang={lang} />
+          </div>
         </div>
 
+        {/* Center: Desktop Navigation */}
         <nav className="hidden items-center space-x-6 text-sm font-medium md:flex">
           {navLinks.map((link) => (
              link.isDropdown && link.sublinks ? (
@@ -90,56 +126,20 @@ export function Header({ lang, dictionary }: { lang: Locale; dictionary: Diction
               )
           ))}
         </nav>
+        
+        {/* Center: Mobile Logo */}
+        <div className="md:hidden">
+            <Logo lang={lang} />
+        </div>
 
-        <div className="flex flex-1 items-center justify-between space-x-2 md:justify-end">
-          <div className="md:hidden">
-            <Sheet>
-              <SheetTrigger asChild>
-                <Button variant="ghost" size="icon">
-                  <Menu className="h-6 w-6" />
-                  <span className="sr-only">Open Menu</span>
-                </Button>
-              </SheetTrigger>
-              <SheetContent side="left" className="pr-0">
-                <div className="flex h-full flex-col p-6">
-                <Logo lang={lang} />
-                  <nav className="mt-8 flex flex-col space-y-4">
-                    {navLinks.map((link) => (
-                      <Link
-                        key={link.href}
-                        href={link.href}
-                        className="text-lg font-medium transition-colors hover:text-accent"
-                      >
-                        {link.label}
-                      </Link>
-                    ))}
-                  </nav>
-                  <Button asChild className="mt-auto" size="lg">
-                    <Link href={`/${lang}/kontakt`}>
-                      <Briefcase className="mr-2 h-5 w-5" />
-                      {navigation.consultation}
-                    </Link>
-                  </Button>
-                </div>
-              </SheetContent>
-            </Sheet>
-          </div>
-          
-          <div className="w-full flex-1 md:w-auto md:flex-none">
-             {/* Centered Logo on Mobile */}
-            <div className="md:hidden flex justify-center">
-              <Logo lang={lang} />
-            </div>
-          </div>
-
-          <div className="flex items-center">
+        {/* Right side: Language Switcher and Consultation Button */}
+        <div className="flex items-center space-x-2">
             <LanguageSwitcher />
             <Button asChild className="hidden md:inline-flex" variant="default" style={{backgroundColor: "hsl(var(--accent))", color: "hsl(var(--accent-foreground))"}}>
               <Link href={`/${lang}/kontakt`}>
                 {navigation.consultation}
               </Link>
             </Button>
-          </div>
         </div>
       </div>
     </header>
