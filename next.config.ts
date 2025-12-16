@@ -33,6 +33,12 @@ const nextConfig: NextConfig = {
         hostname: 'cdn.um.warszawa.pl',
         port: '',
         pathname: '/**',
+      },
+      {
+        protocol: 'https',
+        hostname: 'focusonbusiness.eu',
+        port: '',
+        pathname: '/**',
       }
     ],
   },
