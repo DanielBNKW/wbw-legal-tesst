@@ -1,23 +1,51 @@
 import Link from 'next/link';
 import { Button } from '@/components/ui/button';
 import { Sheet, SheetContent, SheetTrigger } from '@/components/ui/sheet';
-import { Menu, Briefcase } from 'lucide-react';
+import { Menu, Briefcase, ChevronDown } from 'lucide-react';
 import { LanguageSwitcher } from './language-switcher';
 import { Logo } from '../logo';
 import { type Dictionary } from '@/i18n/get-dictionary';
 import { type Locale } from '@/i18n';
+import {
+  DropdownMenu,
+  DropdownMenuContent,
+  DropdownMenuItem,
+  DropdownMenuTrigger,
+} from "@/components/ui/dropdown-menu"
+
 
 type NavLink = {
   href: string;
   label: string;
+  isDropdown?: boolean;
+  sublinks?: NavLink[];
 };
 
+const serviceKeys = [
+  'corporate_law',
+  'litigation_arbitration',
+  'real_estate',
+  'employment_law',
+  'ma',
+  'tax_advisory',
+  'immigration_law',
+  'contract_law',
+];
+
 export function Header({ lang, dictionary }: { lang: Locale; dictionary: Dictionary }) {
-  const { navigation } = dictionary;
+  const { navigation, services: servicesDict } = dictionary;
   const navLinks: NavLink[] = [
     { href: `/${lang}`, label: navigation.home },
     { href: `/${lang}/o-nas`, label: navigation.about },
-    { href: `/${lang}/uslugi`, label: navigation.services },
+    { 
+      href: `/${lang}/uslugi`, 
+      label: navigation.services, 
+      isDropdown: true, 
+      sublinks: serviceKeys.map(key => ({
+        href: `/${lang}/uslugi#${key}`,
+        label: servicesDict[key].title,
+      }))
+    },
     { href: `/${lang}/zespol`, label: navigation.team },
     { href: `/${lang}/blog`, label: navigation.blog },
     { href: `/${lang}/kontakt`, label: navigation.contact },
@@ -32,13 +60,34 @@ export function Header({ lang, dictionary }: { lang: Locale; dictionary: Diction
 
         <nav className="hidden items-center space-x-6 text-sm font-medium md:flex">
           {navLinks.map((link) => (
-            <Link
-              key={link.href}
-              href={link.href}
-              className="transition-colors hover:text-accent"
-            >
-              {link.label}
-            </Link>
+             link.isDropdown && link.sublinks ? (
+                <DropdownMenu key={link.href}>
+                  <DropdownMenuTrigger asChild>
+                    <Link
+                      href={link.href}
+                      className="flex items-center transition-colors hover:text-accent"
+                    >
+                      {link.label}
+                      <ChevronDown className="relative top-[1px] ml-1 h-3 w-3" />
+                    </Link>
+                  </DropdownMenuTrigger>
+                  <DropdownMenuContent>
+                    {link.sublinks.map(sublink => (
+                       <DropdownMenuItem key={sublink.href} asChild>
+                        <Link href={sublink.href}>{sublink.label}</Link>
+                      </DropdownMenuItem>
+                    ))}
+                  </DropdownMenuContent>
+                </DropdownMenu>
+              ) : (
+                <Link
+                  key={link.href}
+                  href={link.href}
+                  className="transition-colors hover:text-accent"
+                >
+                  {link.label}
+                </Link>
+              )
           ))}
         </nav>
 

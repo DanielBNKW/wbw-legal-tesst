@@ -5,17 +5,19 @@ import Link from 'next/link'
 import { Button } from '@/components/ui/button'
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card'
 import { PlaceHolderImages } from '@/lib/placeholder-images'
-import { Trophy, Users, Languages, ArrowRight } from 'lucide-react'
+import { Trophy, Users, Languages, ArrowRight, Briefcase, Gavel, Building, Handshake, Percent, ShieldCheck, FileText } from 'lucide-react'
 import { Avatar, AvatarFallback, AvatarImage } from '@/components/ui/avatar'
 import { Badge } from '@/components/ui/badge'
 
 const services = [
-  'corporate_law',
-  'litigation_arbitration',
-  'real_estate',
-  'employment_law',
-  'ma',
-  'tax_advisory',
+  { key: 'corporate_law', icon: <Building className="h-10 w-10 text-accent" /> },
+  { key: 'litigation_arbitration', icon: <Gavel className="h-10 w-10 text-accent" /> },
+  { key: 'real_estate', icon: <Briefcase className="h-10 w-10 text-accent" /> },
+  { key: 'employment_law', icon: <Users className="h-10 w-10 text-accent" /> },
+  { key: 'ma', icon: <Handshake className="h-10 w-10 text-accent" /> },
+  { key: 'tax_advisory', icon: <Percent className="h-10 w-10 text-accent" /> },
+  { key: 'immigration_law', icon: <ShieldCheck className="h-10 w-10 text-accent" /> },
+  { key: 'contract_law', icon: <FileText className="h-10 w-10 text-accent" /> },
 ];
 
 const team = [
@@ -129,17 +131,19 @@ export default async function Home({ params: { lang } }: { params: { lang: Local
              <h2 className="font-headline text-3xl font-bold tracking-tight text-primary dark:text-white sm:text-4xl">
               {dictionary.home.services_overview.title}
             </h2>
+             <p className="mt-4 text-lg text-muted-foreground">{dictionary.services.page_subtitle}</p>
           </div>
-          <div className="mt-16 grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3">
-            {services.map((serviceKey) => (
-              <Card key={serviceKey} className="transform transition-transform duration-300 hover:-translate-y-2 hover:shadow-xl">
-                <CardHeader>
-                  <CardTitle>{dictionary.services[serviceKey].title}</CardTitle>
+          <div className="mt-16 grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-4">
+            {services.map((service) => (
+              <Card key={service.key} className="transform transition-transform duration-300 hover:-translate-y-2 hover:shadow-xl text-center">
+                <CardHeader className="items-center">
+                  {service.icon}
+                  <CardTitle className="text-xl mt-4">{dictionary.services[service.key].title}</CardTitle>
                 </CardHeader>
                 <CardContent>
-                  <p className="text-muted-foreground mb-4">{dictionary.services[serviceKey].description}</p>
+                  <p className="text-muted-foreground mb-4 text-sm">{dictionary.services[service.key].description}</p>
                    <Button asChild variant="link" className="p-0 text-accent">
-                    <Link href={`/${lang}/uslugi#${serviceKey}`}>
+                    <Link href={`/${lang}/uslugi#${service.key}`}>
                       {dictionary.home.services_overview.learn_more} <ArrowRight className="ml-2 h-4 w-4" />
                     </Link>
                   </Button>
