@@ -105,20 +105,53 @@
   "team_page": {
     "page_title": "Poznaj Naszych Ekspertów",
     "page_subtitle": "Oddany zespół profesjonalistów prawnych, łączący doświadczenie, innowacyjność i zaangażowanie w sukces klienta.",
-    "view_linkedin": "Zobacz profil na LinkedIn"
+    "view_linkedin": "Zobacz profil",
+    "expertise_areas": "Obszary Specjalizacji",
+    "languages": "Języki",
+    "memberships": "Członkostwa"
   },
   "team": {
     "wladyslaw-bienkowski": {
       "title": "Założyciel i Partner Zarządzający",
-      "bio": "Władysław jest uznanym ekspertem w dziedzinie prawa korporacyjnego oraz fuzji i przejęć, z ponad 20-letnim doświadczeniem. Jest rekomendowany przez Legal 500 jako wiodący prawnik w Polsce. Założył WBW Legal, aby stworzyć kancelarię skoncentrowaną na kliencie i dostarczającą wyniki."
+      "email": "w.bienkowski@wbwlegal.pl",
+      "phone": "+48 22 123 4567",
+      "linkedin": "#",
+      "bio": {
+        "p1": "Władysław Bieńkowski jest wizjonerskim założycielem WBW Legal, wnoszącym ponad 15 lat doświadczenia w polskim i międzynarodowym prawie. Specjalizuje się w prawie korporacyjnym, fuzjach i przejęciach oraz złożonych sporach handlowych. Pod jego kierownictwem WBW Legal osiągnęło kolejne notowania w rankingu Legal 500 i zbudowało reputację doskonałości na warszawskim rynku prawniczym.",
+        "p2": "Władysław doradzał międzynarodowym korporacjom, polskim przedsiębiorstwom i startupom w sprawach od transakcji transgranicznych po zgodność z przepisami. Jego podejście skoncentrowane na kliencie i strategiczne myślenie uczyniły go zaufanym doradcą dla firm poruszających się po dynamicznym krajobrazie prawnym Polski.",
+        "p3": "Ukończył prawo na Uniwersytecie Warszawskim, jest członkiem polskiej adwkatury i biegle włada językiem polskim, angielskim i rosyjskim. Poza praktyką prawniczą Władysław ceni muzykę klasyczną i mentoring młodych prawników."
+      },
+      "expertise": ["Prawo Korporacyjne", "Fuzje i Przejęcia", "Spory Sądowe"],
+      "languages": ["Polski", "Angielski", "Rosyjski"],
+      "memberships": ["Okręgowa Izba Radców Prawnych", "Międzynarodowe Stowarzyszenie Prawników", "Warszawska Izba Gospodarcza"]
     },
     "agata-jeszczyna": {
       "title": "Starszy Prawnik",
-      "bio": "Agata specjalizuje się w sporach handlowych i arbitrażu międzynarodowym. Z powodzeniem reprezentowała klientów w licznych sporach o wysokiej wartości przed polskimi sądami i międzynarodowymi trybunałami arbitrażowymi. Biegle włada językiem polskim i angielskim."
+      "email": "a.jeszczyna@wbwlegal.pl",
+      "phone": "+48 22 123 4568",
+      "linkedin": "#",
+      "bio": {
+        "p1": "Agata specjalizuje się w sporach handlowych i arbitrażu międzynarodowym. Z powodzeniem reprezentowała klientów w licznych sporach o wysokiej wartości przed polskimi sądami i międzynarodowymi trybunałami arbitrażowymi.",
+        "p2": "Jej praktyka obejmuje również doradztwo w skomplikowanych sporach umownych i postępowaniach egzekucyjnych. Jest znana z drobiazgowego przygotowania i przekonującej argumentacji.",
+        "p3": "Agata jest absolwentką Uniwersytetu Jagiellońskiego i biegle włada językiem polskim i angielskim. Jest aktywnym członkiem kilku forów dla młodych praktyków arbitrażu."
+      },
+      "expertise": ["Spory i Arbitraż", "Prawo Umów", "Rozwiązywanie Sporów"],
+      "languages": ["Polski", "Angielski"],
+      "memberships": ["Okręgowa Izba Radców Prawnych", "Forum Młodych Arbitrów"]
     },
     "natalia-tymoshenko": {
       "title": "Prawnik",
-      "bio": "Natalia koncentruje się na prawie pracy i imigracyjnym. Zapewnia bieżące wsparcie prawne dla klientów korporacyjnych we wszystkich sprawach związanych z zatrudnianiem pracowników z Polski i z zagranicy. Biegle włada językiem polskim, rosyjskim i angielskim."
+      "email": "n.tymoshenko@wbwlegal.pl",
+      "phone": "+48 22 123 4569",
+      "linkedin": "#",
+      "bio": {
+        "p1": "Natalia koncentruje się na prawie pracy i imigracyjnym. Zapewnia bieżące wsparcie prawne dla klientów korporacyjnych we wszystkich sprawach związanych z zatrudnianiem pracowników z Polski i z zagranicy.",
+        "p2": "Pomaga klientom w uzyskiwaniu pozwoleń na pracę, kart pobytu oraz w poruszaniu się po zawiłościach polskich przepisów prawa pracy. Szczególnie interesuje ją mobilność pracowników w UE.",
+        "p3": "Natalia ukończyła studia na Uniwersytecie Kijowskim i uzupełniła swoje kwalifikacje prawnicze w Polsce na Uniwersytecie Warszawskim. Biegle włada językiem polskim, rosyjskim, ukraińskim i angielskim."
+      },
+      "expertise": ["Prawo Pracy", "Prawo Imigracyjne", "Prawo Korporacyjne"],
+      "languages": ["Polski", "Rosyjski", "Ukraiński", "Angielski"],
+      "memberships": ["Okręgowa Izba Adwokacka w Warszawie"]
     }
   },
   "blog_page": {

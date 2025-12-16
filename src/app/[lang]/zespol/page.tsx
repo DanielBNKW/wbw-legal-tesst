@@ -2,10 +2,9 @@ import { getDictionary } from '@/i18n/get-dictionary'
 import { Locale } from '@/i18n'
 import Image from 'next/image'
 import { PlaceHolderImages } from '@/lib/placeholder-images'
-import { Avatar, AvatarFallback, AvatarImage } from '@/components/ui/avatar'
 import type { Metadata } from 'next';
-import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
-import { Linkedin } from 'lucide-react';
+import { Card, CardContent } from '@/components/ui/card';
+import { Linkedin, Mail, Phone, Briefcase, Languages, Award } from 'lucide-react';
 import Link from 'next/link';
 import { Button } from '@/components/ui/button';
 
@@ -13,23 +12,17 @@ const team = [
   { 
     id: 'wladyslaw-bienkowski', 
     name: 'Władysław Bieńkowski', 
-    titleKey: 'founder_managing_partner', 
-    imageId: 'team-headshot-wladyslaw',
-    bioKey: 'wladyslaw_bio'
+    imageId: 'team-headshot-wladyslaw'
   },
   { 
     id: 'agata-jeszczyna', 
     name: 'Agata Jeszczyna', 
-    titleKey: 'senior_associate', 
-    imageId: 'team-headshot-agata',
-    bioKey: 'agata_bio'
+    imageId: 'team-headshot-agata'
   },
   { 
     id: 'natalia-tymoshenko', 
     name: 'Natalia Tymoshenko', 
-    titleKey: 'associate', 
-    imageId: 'team-headshot-natalia',
-    bioKey: 'natalia_bio'
+    imageId: 'team-headshot-natalia'
   },
 ];
 
@@ -63,30 +56,56 @@ export default async function TeamPage({ params: { lang } }: { params: { lang: L
       <section className="py-20 lg:py-24">
         <div className="container">
           <div className="space-y-20">
-            {team.map((member, index) => {
-              const image = PlaceHolderImages.find(p => p.id === member.imageId);
+            {team.map((member) => {
+              const memberInfo = dictionary.team[member.id];
               return (
-                <Card id={member.id} key={member.id} className="overflow-hidden">
-                   <div className={`grid grid-cols-1 md:grid-cols-3 gap-8 items-center ${index % 2 !== 0 ? 'md:flex-row-reverse' : ''}`}>
-                        <div className={`flex justify-center items-center p-8 bg-secondary md:col-span-1 ${index % 2 !== 0 ? 'md:order-last' : ''}`}>
-                            {image && (
-                                <Avatar className="h-48 w-48 border-4 border-accent">
-                                    <AvatarImage src={image.imageUrl} alt={member.name} data-ai-hint={image.imageHint}/>
-                                    <AvatarFallback>{member.name.charAt(0)}</AvatarFallback>
-                                </Avatar>
-                            )}
+                <Card id={member.id} key={member.id} className="overflow-hidden shadow-lg">
+                   <div className="grid grid-cols-1 md:grid-cols-12">
+                        <div className="md:col-span-3 bg-gradient-to-br from-primary to-accent">
+                            <div className="h-full w-full min-h-[150px] md:min-h-0"></div>
                         </div>
-                        <div className="p-8 md:col-span-2">
-                             <h2 className="font-headline text-3xl font-bold">{member.name}</h2>
-                             <p className="text-accent text-lg font-semibold mt-1">{dictionary.team[member.id].title}</p>
-                             <div className="mt-4 prose dark:prose-invert max-w-none text-muted-foreground">
-                                <p>{dictionary.team[member.id].bio}</p>
-                             </div>
-                             <Button asChild variant="ghost" className="mt-4 p-0">
-                                <a href="#" target="_blank" rel="noopener noreferrer" className="text-accent">
-                                    <Linkedin className="mr-2 h-5 w-5" /> {dictionary.team_page.view_linkedin}
+                        <div className="p-8 md:p-10 md:col-span-9">
+                             <h2 className="font-headline text-3xl font-bold text-primary dark:text-white">{member.name}</h2>
+                             <p className="text-accent text-lg font-semibold mt-1">{memberInfo.title}</p>
+                             
+                             <div className="flex flex-wrap gap-x-6 gap-y-2 text-sm text-muted-foreground mt-4 border-b pb-6">
+                                <a href={`mailto:${memberInfo.email}`} className="flex items-center hover:text-accent">
+                                    <Mail className="mr-2 h-4 w-4"/> {memberInfo.email}
                                 </a>
-                             </Button>
+                                <a href={`tel:${memberInfo.phone.replace(/\s/g, '')}`} className="flex items-center hover:text-accent">
+                                    <Phone className="mr-2 h-4 w-4"/> {memberInfo.phone}
+                                </a>
+                                <a href={memberInfo.linkedin} target="_blank" rel="noopener noreferrer" className="flex items-center hover:text-accent">
+                                    <Linkedin className="mr-2 h-4 w-4" /> {dictionary.team_page.view_linkedin}
+                                </a>
+                             </div>
+
+                             <div className="mt-6 prose prose-slate dark:prose-invert max-w-none text-muted-foreground space-y-4">
+                                <p>{memberInfo.bio.p1}</p>
+                                <p>{memberInfo.bio.p2}</p>
+                                <p>{memberInfo.bio.p3}</p>
+                             </div>
+
+                            <div className="mt-8 grid grid-cols-1 md:grid-cols-3 gap-8 text-sm">
+                                <div>
+                                    <h3 className="font-headline font-semibold text-primary dark:text-white mb-3">{dictionary.team_page.expertise_areas}</h3>
+                                    <ul className="list-disc list-inside text-muted-foreground space-y-1">
+                                        {memberInfo.expertise.map((item, i) => <li key={i}>{item}</li>)}
+                                    </ul>
+                                </div>
+                                <div>
+                                    <h3 className="font-headline font-semibold text-primary dark:text-white mb-3">{dictionary.team_page.languages}</h3>
+                                     <ul className="list-disc list-inside text-muted-foreground space-y-1">
+                                        {memberInfo.languages.map((item, i) => <li key={i}>{item}</li>)}
+                                    </ul>
+                                </div>
+                                <div>
+                                    <h3 className="font-headline font-semibold text-primary dark:text-white mb-3">{dictionary.team_page.memberships}</h3>
+                                     <ul className="list-disc list-inside text-muted-foreground space-y-1">
+                                        {memberInfo.memberships.map((item, i) => <li key={i}>{item}</li>)}
+                                    </ul>
+                                </div>
+                            </div>
                         </div>
                    </div>
                 </Card>

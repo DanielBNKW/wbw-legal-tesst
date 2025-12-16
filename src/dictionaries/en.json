@@ -105,20 +105,53 @@
   "team_page": {
     "page_title": "Meet Our Experts",
     "page_subtitle": "A dedicated team of legal professionals combining experience, innovation, and a commitment to client success.",
-    "view_linkedin": "View LinkedIn Profile"
+    "view_linkedin": "View Profile",
+    "expertise_areas": "Expertise Areas",
+    "languages": "Languages",
+    "memberships": "Memberships"
   },
   "team": {
     "wladyslaw-bienkowski": {
       "title": "Founder & Managing Partner",
-      "bio": "Władysław is a renowned expert in corporate and M&A law, with over 20 years of experience. He is recognized by Legal 500 as a leading lawyer in Poland. He founded WBW Legal to create a client-focused firm that delivers results."
+      "email": "w.bienkowski@wbwlegal.pl",
+      "phone": "+48 22 123 4567",
+      "linkedin": "#",
+      "bio": {
+        "p1": "Władysław Bieńkowski is the visionary founder of WBW Legal, bringing over 15 years of experience in Polish and international law. He specializes in corporate law, mergers and acquisitions, and complex commercial litigation. Under his leadership, WBW Legal has achieved consecutive Legal 500 rankings and built a reputation for excellence in Warsaw's legal market.",
+        "p2": "Władysław has advised multinational corporations, Polish enterprises, and startups on matters ranging from cross-border transactions to regulatory compliance. His client-centric approach and strategic thinking have made him a trusted advisor to businesses navigating Poland's dynamic legal landscape.",
+        "p3": "He holds a law degree from the University of Warsaw, is admitted to the Polish Bar, and is fluent in Polish, English, and Russian. When not practicing law, Władysław enjoys classical music and mentoring young lawyers."
+      },
+      "expertise": ["Corporate Law", "M&A", "Litigation"],
+      "languages": ["Polish", "English", "Russian"],
+      "memberships": ["Polish Bar Association", "International Bar Association", "Warsaw Chamber of Commerce"]
     },
     "agata-jeszczyna": {
       "title": "Senior Associate",
-      "bio": "Agata specializes in commercial litigation and international arbitration. She has successfully represented clients in numerous high-stakes disputes before Polish courts and international arbitral tribunals. She is fluent in Polish and English."
+      "email": "a.jeszczyna@wbwlegal.pl",
+      "phone": "+48 22 123 4568",
+      "linkedin": "#",
+      "bio": {
+        "p1": "Agata specializes in commercial litigation and international arbitration. She has successfully represented clients in numerous high-stakes disputes before Polish courts and international arbitral tribunals.",
+        "p2": "Her practice also includes advising on complex contractual disputes and enforcement proceedings. She is known for her meticulous preparation and persuasive advocacy.",
+        "p3": "Agata is a graduate of Jagiellonian University and is fluent in Polish and English. She is an active member of several young arbitration practitioners' forums."
+      },
+      "expertise": ["Litigation & Arbitration", "Contract Law", "Dispute Resolution"],
+      "languages": ["Polish", "English"],
+      "memberships": ["Polish Bar Association", "Young Arbitrators Forum"]
     },
     "natalia-tymoshenko": {
       "title": "Associate",
-      "bio": "Natalia focuses on employment and immigration law. She provides ongoing legal support to corporate clients on all matters related to employing Polish and foreign workers. She is fluent in Polish, Russian, and English."
+      "email": "n.tymoshenko@wbwlegal.pl",
+      "phone": "+48 22 123 4569",
+      "linkedin": "#",
+      "bio": {
+        "p1": "Natalia focuses on employment and immigration law. She provides ongoing legal support to corporate clients on all matters related to employing Polish and foreign workers.",
+        "p2": "She assists clients with obtaining work permits, residence permits, and navigating the complexities of Polish labor regulations. She has a particular interest in the mobility of workers within the EU.",
+        "p3": "Natalia graduated from the University of Kyiv and completed her Polish law qualifications at the University of Warsaw. She is fluent in Polish, Russian, Ukrainian, and English."
+      },
+      "expertise": ["Employment Law", "Immigration Law", "Corporate Law"],
+      "languages": ["Polish", "Russian", "Ukrainian", "English"],
+      "memberships": ["Warsaw Bar Association of Attorneys-at-Law"]
     }
   },
   "blog_page": {
