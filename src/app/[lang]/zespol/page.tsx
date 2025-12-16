@@ -58,11 +58,21 @@ export default async function TeamPage({ params: { lang } }: { params: { lang: L
           <div className="space-y-20">
             {team.map((member) => {
               const memberInfo = dictionary.team[member.id];
+              const memberImage = PlaceHolderImages.find(p => p.id === member.imageId);
               return (
                 <Card id={member.id} key={member.id} className="overflow-hidden shadow-lg">
                    <div className="grid grid-cols-1 md:grid-cols-12">
-                        <div className="md:col-span-3 bg-gradient-to-br from-primary to-accent">
-                            <div className="h-full w-full min-h-[150px] md:min-h-0"></div>
+                        <div className="md:col-span-3">
+                          {memberImage && (
+                            <Image 
+                              src={memberImage.imageUrl}
+                              alt={member.name}
+                              width={400}
+                              height={500}
+                              className="h-full w-full object-cover"
+                              data-ai-hint={memberImage.imageHint}
+                            />
+                          )}
                         </div>
                         <div className="p-8 md:p-10 md:col-span-9">
                              <h2 className="font-headline text-3xl font-bold text-primary dark:text-white">{member.name}</h2>
