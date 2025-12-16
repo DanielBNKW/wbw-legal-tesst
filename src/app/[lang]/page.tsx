@@ -86,49 +86,44 @@ export default async function Home({ params: { lang } }: { params: { lang: Local
       </section>
 
       {/* About Summary Section */}
-      <section className="py-20 lg:py-24">
+      <section className="py-20 lg:py-24 bg-secondary">
         <div className="container">
-          <div className="grid grid-cols-1 gap-12 lg:grid-cols-2 lg:gap-16 items-center">
-            <div className="space-y-6">
-              <h2 className="font-headline text-3xl font-bold tracking-tight text-primary dark:text-white sm:text-4xl">
-                {dictionary.home.about_summary.title}
-              </h2>
-              <p className="text-lg text-muted-foreground">{dictionary.home.about_summary.content}</p>
-              <Button asChild variant="link" className="p-0 text-base text-accent">
-                <Link href={`/${lang}/o-nas`}>
-                    {dictionary.home.services_overview.learn_more} <ArrowRight className="ml-2 h-4 w-4" />
-                </Link>
-              </Button>
-            </div>
-            <div className="space-y-8">
-                <div className="flex items-start gap-6">
-                    <Trophy className="h-10 w-10 text-accent flex-shrink-0 mt-1" />
-                    <div>
-                        <h3 className="font-headline text-xl font-semibold">{dictionary.home.about_summary.stat1_title}</h3>
-                        <p className="text-muted-foreground">{dictionary.home.about_summary.stat1_desc}</p>
-                    </div>
-                </div>
-                <div className="flex items-start gap-6">
-                    <Users className="h-10 w-10 text-accent flex-shrink-0 mt-1" />
-                    <div>
-                        <h3 className="font-headline text-xl font-semibold">{dictionary.home.about_summary.stat2_title}</h3>
-                        <p className="text-muted-foreground">{dictionary.home.about_summary.stat2_desc}</p>
-                    </div>
-                </div>
-                <div className="flex items-start gap-6">
-                    <Languages className="h-10 w-10 text-accent flex-shrink-0 mt-1" />
-                    <div>
-                        <h3 className="font-headline text-xl font-semibold">{dictionary.home.about_summary.stat3_title}</h3>
-                        <p className="text-muted-foreground">{dictionary.home.about_summary.stat3_desc}</p>
-                    </div>
-                </div>
-            </div>
+          <div className="mx-auto max-w-3xl text-center">
+            <h2 className="font-headline text-3xl font-bold tracking-tight text-primary dark:text-white sm:text-4xl">
+              {dictionary.home.about_summary.title}
+            </h2>
+            <p className="mt-6 text-lg text-muted-foreground">
+              {dictionary.home.about_summary.content}
+            </p>
+          </div>
+          <div className="mt-16 grid grid-cols-1 gap-8 md:grid-cols-3">
+            <Card className="text-center">
+              <CardContent className="pt-6">
+                <Trophy className="h-10 w-10 text-accent mx-auto" />
+                <h3 className="mt-4 font-headline text-xl font-semibold">{dictionary.home.about_summary.stat1_title}</h3>
+                <p className="mt-1 text-muted-foreground">{dictionary.home.about_summary.stat1_desc}</p>
+              </CardContent>
+            </Card>
+            <Card className="text-center">
+              <CardContent className="pt-6">
+                <Users className="h-10 w-10 text-accent mx-auto" />
+                <h3 className="mt-4 font-headline text-xl font-semibold">{dictionary.home.about_summary.stat2_title}</h3>
+                <p className="mt-1 text-muted-foreground">{dictionary.home.about_summary.stat2_desc}</p>
+              </CardContent>
+            </Card>
+            <Card className="text-center">
+              <CardContent className="pt-6">
+                <Languages className="h-10 w-10 text-accent mx-auto" />
+                <h3 className="mt-4 font-headline text-xl font-semibold">{dictionary.home.about_summary.stat3_title}</h3>
+                <p className="mt-1 text-muted-foreground">{dictionary.home.about_summary.stat3_desc}</p>
+              </CardContent>
+            </Card>
           </div>
         </div>
       </section>
 
       {/* Services Overview */}
-      <section className="bg-secondary py-20 lg:py-24">
+      <section className="bg-background py-20 lg:py-24">
         <div className="container">
           <div className="mx-auto max-w-2xl text-center">
              <h2 className="font-headline text-3xl font-bold tracking-tight text-primary dark:text-white sm:text-4xl">
@@ -156,7 +151,7 @@ export default async function Home({ params: { lang } }: { params: { lang: Local
       </section>
       
       {/* Team Teaser */}
-      <section className="py-20 lg:py-24">
+      <section className="bg-secondary py-20 lg:py-24">
         <div className="container">
           <div className="mx-auto max-w-2xl text-center">
             <h2 className="font-headline text-3xl font-bold tracking-tight text-primary dark:text-white sm:text-4xl">
@@ -198,7 +193,7 @@ export default async function Home({ params: { lang } }: { params: { lang: Local
       </section>
 
       {/* Recent News/Blog */}
-      <section className="bg-secondary py-20 lg:py-24">
+      <section className="bg-background py-20 lg:py-24">
         <div className="container">
            <div className="flex justify-between items-center mb-12">
             <h2 className="font-headline text-3xl font-bold tracking-tight text-primary dark:text-white sm:text-4xl">
