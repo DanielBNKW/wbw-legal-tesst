@@ -158,31 +158,42 @@ export default async function Home({ params: { lang } }: { params: { lang: Local
       {/* Team Teaser */}
       <section className="py-20 lg:py-24">
         <div className="container">
-            <div className="mx-auto max-w-2xl text-center">
-                <h2 className="font-headline text-3xl font-bold tracking-tight text-primary dark:text-white sm:text-4xl">
-                    {dictionary.home.team_teaser.title}
-                </h2>
-            </div>
-            <div className="mt-16 grid grid-cols-1 gap-12 md:grid-cols-3">
-                {team.map(member => {
-                    const image = PlaceHolderImages.find(p => p.id === member.imageId);
-                    return (
-                        <div key={member.id} className="text-center">
-                            {image && (
-                                <Avatar className="mx-auto h-40 w-40 border-4 border-accent">
-                                    <AvatarImage src={image.imageUrl} alt={member.name} data-ai-hint={image.imageHint}/>
-                                    <AvatarFallback>{member.name.charAt(0)}</AvatarFallback>
-                                </Avatar>
-                            )}
-                            <h3 className="mt-6 font-headline text-xl font-semibold">{member.name}</h3>
-                            <p className="text-accent">{dictionary.team[member.id].title}</p>
-                            <Button asChild variant="link" className="mt-2 text-base">
-                                <Link href={`/${lang}/zespol#${member.id}`}>{dictionary.home.team_teaser.view_profile}</Link>
-                            </Button>
-                        </div>
-                    )
-                })}
-            </div>
+          <div className="mx-auto max-w-2xl text-center">
+            <h2 className="font-headline text-3xl font-bold tracking-tight text-primary dark:text-white sm:text-4xl">
+                {dictionary.home.team_teaser.title}
+            </h2>
+            <p className="mt-4 text-lg text-muted-foreground">{dictionary.home.team_teaser.subtitle}</p>
+          </div>
+          <div className="mt-16 grid grid-cols-1 gap-8 md:grid-cols-3">
+            {team.map(member => {
+              const image = PlaceHolderImages.find(p => p.id === member.imageId);
+              return (
+                <Card key={member.id} className="overflow-hidden group">
+                  <div className="aspect-[4/3] bg-secondary overflow-hidden">
+                    {image && (
+                      <Image
+                        src={image.imageUrl}
+                        alt={member.name}
+                        width={400}
+                        height={300}
+                        className="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105"
+                        data-ai-hint={image.imageHint}
+                      />
+                    )}
+                  </div>
+                  <CardContent className="p-6 text-center">
+                    <h3 className="font-headline text-xl font-semibold">{member.name}</h3>
+                    <p className="text-muted-foreground mt-1">{dictionary.team[member.id].title}</p>
+                    <Button asChild variant="link" className="mt-4 text-accent">
+                      <Link href={`/${lang}/zespol#${member.id}`}>
+                        {dictionary.home.team_teaser.view_profile} <ArrowRight className="ml-2 h-4 w-4" />
+                      </Link>
+                    </Button>
+                  </CardContent>
+                </Card>
+              )
+            })}
+          </div>
         </div>
       </section>
 

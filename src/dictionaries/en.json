@@ -38,6 +38,7 @@
     },
     "team_teaser": {
       "title": "Meet Our Team",
+      "subtitle": "Experienced lawyers with an international perspective",
       "view_profile": "View Profile"
     },
     "news": {
@@ -207,7 +208,7 @@
         "title": "Key Challenges in Cross-Border Litigation within the EU",
         "excerpt": "Navigating jurisdiction, applicable law, and enforcement of judgments in a multi-national context.",
         "content": {
-            "p1": "With the increasing globalization of business, cross-border disputes are becoming more common. For companies operating within the European Union, a unified legal framework exists, yet navigating it presents unique challenges related to jurisdiction, applicable law, and the enforcement of judgments.",
+            "p1": "With the increasing globalization of business, cross-border disputes are becoming more common. For companies operating within the EU, a unified legal framework exists, yet navigating it presents unique challenges related to jurisdiction, applicable law, and the enforcement of judgments.",
             "p2": "The first hurdle in any cross-border case is determining which country's courts have jurisdiction. The Brussels I bis Regulation generally provides that a defendant should be sued in their country of domicile. However, there are crucial exceptions, such as for matters relating to contracts (place of performance) or torts (place where the harmful event occurred).",
             "h3_1": "Determining Applicable Law:",
             "p3": "Once jurisdiction is established, the court must determine which country's substantive law applies. The Rome I and Rome II Regulations govern this choice of law for contractual and non-contractual obligations, respectively. Key principles include:",
