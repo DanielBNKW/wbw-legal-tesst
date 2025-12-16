@@ -4,6 +4,8 @@ import Image from 'next/image'
 import { PlaceHolderImages } from '@/lib/placeholder-images'
 import { Trophy, Scale, Globe } from 'lucide-react'
 import type { Metadata } from 'next';
+import { Button } from '@/components/ui/button';
+import Link from 'next/link';
 
 export async function generateMetadata({ params: { lang } }: { params: { lang: Locale } }): Promise<Metadata> {
   const dictionary = await getDictionary(lang);
