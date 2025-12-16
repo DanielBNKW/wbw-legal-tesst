@@ -168,13 +168,13 @@ export default async function Home({ params: { lang } }: { params: { lang: Local
               const image = PlaceHolderImages.find(p => p.id === member.imageId);
               return (
                 <Card key={member.id} className="overflow-hidden group">
-                  <div className="aspect-[4/3] bg-secondary overflow-hidden">
+                  <div className="aspect-[3/4] bg-secondary overflow-hidden">
                     {image && (
                       <Image
                         src={image.imageUrl}
                         alt={member.name}
                         width={400}
-                        height={300}
+                        height={533}
                         className="w-full h-full object-cover object-top transition-transform duration-300 group-hover:scale-105"
                         data-ai-hint={image.imageHint}
                       />
