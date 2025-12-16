@@ -42,7 +42,7 @@ export function Header({ lang, dictionary }: { lang: Locale; dictionary: Diction
       label: navigation.services, 
       isDropdown: true, 
       sublinks: serviceKeys.map(key => ({
-        href: `/${lang}/uslugi#${key}`,
+        href: `/${lang}/uslugi/${key}`,
         label: servicesDict[key].title,
       }))
     },

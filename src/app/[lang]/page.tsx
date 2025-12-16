@@ -143,7 +143,7 @@ export default async function Home({ params: { lang } }: { params: { lang: Local
                 <CardContent>
                   <p className="text-muted-foreground mb-4 text-sm">{dictionary.services[service.key].description}</p>
                    <Button asChild variant="link" className="p-0 text-accent">
-                    <Link href={`/${lang}/uslugi#${service.key}`}>
+                    <Link href={`/${lang}/uslugi/${service.key}`}>
                       {dictionary.home.services_overview.learn_more} <ArrowRight className="ml-2 h-4 w-4" />
                     </Link>
                   </Button>

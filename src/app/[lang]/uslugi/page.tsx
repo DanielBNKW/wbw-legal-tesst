@@ -6,7 +6,7 @@ import { Briefcase, Gavel, Building, Users, Handshake, Percent, ShieldCheck, Fil
 import Link from 'next/link';
 import { Button } from '@/components/ui/button';
 
-const serviceIcons = {
+const serviceIcons: { [key: string]: React.ReactNode } = {
   corporate_law: <Briefcase className="h-10 w-10 text-accent" />,
   litigation_arbitration: <Gavel className="h-10 w-10 text-accent" />,
   real_estate: <Building className="h-10 w-10 text-accent" />,
@@ -58,15 +58,17 @@ export default async function ServicesPage({ params: { lang } }: { params: { lan
         <div className="container">
           <div className="grid grid-cols-1 gap-12 md:grid-cols-2 lg:grid-cols-3">
             {services.map((serviceKey) => (
-              <Card id={serviceKey} key={serviceKey} className="flex flex-col">
-                <CardHeader className="flex-row items-center gap-4">
-                  {serviceIcons[serviceKey]}
-                  <CardTitle>{dictionary.services[serviceKey].title}</CardTitle>
-                </CardHeader>
-                <CardContent className="flex-grow">
-                  <p className="text-muted-foreground">{dictionary.services[serviceKey].description}</p>
-                </CardContent>
-              </Card>
+              <Link href={`/${lang}/uslugi/${serviceKey}`} key={serviceKey} className="flex">
+                <Card id={serviceKey} className="flex flex-col w-full hover:shadow-xl transition-shadow duration-300">
+                  <CardHeader className="flex-row items-center gap-4">
+                    {serviceIcons[serviceKey]}
+                    <CardTitle>{dictionary.services[serviceKey].title}</CardTitle>
+                  </CardHeader>
+                  <CardContent className="flex-grow">
+                    <p className="text-muted-foreground">{dictionary.services[serviceKey].description}</p>
+                  </CardContent>
+                </Card>
+              </Link>
             ))}
           </div>
         </div>
