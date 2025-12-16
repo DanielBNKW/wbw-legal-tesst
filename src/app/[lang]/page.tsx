@@ -22,7 +22,7 @@ const services = [
 
 const team = [
   { id: 'wladyslaw-bienkowski', name: 'Władysław Bieńkowski', titleKey: 'founder_managing_partner', imageId: 'team-headshot-wladyslaw'},
-  { id: 'agata-jeszczyna', name: 'Agata Jeszczyna', titleKey: 'senior_associate', imageId: 'team-headshot-agata'},
+  { id: 'agata-jeszczyna', name: 'Agata Jeszczyna', titleKey: 'associate', imageId: 'team-headshot-agata'},
   { id: 'natalia-tymoshenko', name: 'Natalia Tymoshenko', titleKey: 'associate', imageId: 'team-headshot-natalia'},
 ]
 
