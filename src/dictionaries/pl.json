@@ -6,7 +6,6 @@
     "team": "Zespół",
     "blog": "Blog",
     "contact": "Kontakt",
-    "seo_analyzer": "Analizator SEO",
     "consultation": "Konsultacja"
   },
   "footer": {
@@ -52,6 +51,20 @@
       "cta": "Umów konsultację"
     }
   },
+  "about": {
+    "page_title": "O Kancelarii WBW Legal",
+    "page_subtitle": "Budowanie dziedzictwa doskonałości prawnej i zaufania klientów w Polsce.",
+    "history_title": "Nasza Historia: Zobowiązanie do Doskonałości",
+    "history_content_p1": "Założona w 2018 roku przez Władysława Bieńkowskiego, wizjonerskiego prawnika z pasją do sprawiedliwości i głębokim zrozumieniem polskiego systemu prawnego, kancelaria WBW Legal powstała z chęci zapewnienia nowego standardu usług prawnych w Warszawie.",
+    "history_content_p2": "Od początkowego skupienia się na prawie korporacyjnym, rozwinęliśmy się w multidyscyplinarną firmę, docenioną przez Legal 500 za naszą pracę w dziedzinie sporów sądowych, fuzji i przejęć oraz prawa międzynarodowego. Nasz rozwój jest świadectwem naszego niezachwianego zaangażowania w sukces naszych klientów.",
+    "values_title": "Nasze Kluczowe Wartości",
+    "value1_title": "Integralność",
+    "value1_desc": "Przestrzegamy najwyższych standardów etycznych, zapewniając przejrzystość i zaufanie we wszystkich relacjach z klientami.",
+    "value2_title": "Doskonałość",
+    "value2_desc": "Zobowiązujemy się do dostarczania wyjątkowej jakości w każdym aspekcie naszej pracy prawnej, od strategii po wykonanie.",
+    "value3_title": "Globalne Spojrzenie",
+    "value3_desc": "Łączymy naszą głęboką lokalną wiedzę z szeroką międzynarodową perspektywą, aby radzić sobie ze złożonymi kwestiami transgranicznymi."
+  },
   "services": {
     "page_title": "Kompleksowe Usługi Prawne w Warszawie",
     "page_subtitle": "Od struktur korporacyjnych po złożone spory sądowe, pokrywamy wszystkie Twoje potrzeby prawne.",
@@ -88,41 +101,148 @@
       "description": "Sporządzanie, opiniowanie i negocjowanie szerokiego zakresu umów handlowych w celu ochrony interesów naszych klientów."
     }
   },
+  "team_page": {
+    "page_title": "Poznaj Naszych Ekspertów",
+    "page_subtitle": "Oddany zespół profesjonalistów prawnych, łączący doświadczenie, innowacyjność i zaangażowanie w sukces klienta.",
+    "view_linkedin": "Zobacz profil na LinkedIn"
+  },
   "team": {
     "wladyslaw-bienkowski": {
-      "title": "Założyciel i Partner Zarządzający"
+      "title": "Założyciel i Partner Zarządzający",
+      "bio": "Władysław jest uznanym ekspertem w dziedzinie prawa korporacyjnego oraz fuzji i przejęć, z ponad 20-letnim doświadczeniem. Jest rekomendowany przez Legal 500 jako wiodący prawnik w Polsce. Założył WBW Legal, aby stworzyć kancelarię skoncentrowaną na kliencie i dostarczającą wyniki."
     },
     "agata-jeszczyna": {
-      "title": "Starszy Prawnik"
+      "title": "Starszy Prawnik",
+      "bio": "Agata specjalizuje się w sporach handlowych i arbitrażu międzynarodowym. Z powodzeniem reprezentowała klientów w licznych sporach o wysokiej wartości przed polskimi sądami i międzynarodowymi trybunałami arbitrażowymi. Biegle włada językiem polskim i angielskim."
     },
     "natalia-tymoshenko": {
-      "title": "Prawnik"
+      "title": "Prawnik",
+      "bio": "Natalia koncentruje się na prawie pracy i imigracyjnym. Zapewnia bieżące wsparcie prawne dla klientów korporacyjnych we wszystkich sprawach związanych z zatrudnianiem pracowników z Polski i z zagranicy. Biegle włada językiem polskim, rosyjskim i angielskim."
     }
+  },
+  "blog_page": {
+    "page_title": "Analizy Prawne",
+    "page_subtitle": "Zapoznaj się z naszymi najnowszymi artykułami, analizami i komentarzami na temat kluczowych zmian prawnych w Polsce i na świecie."
+  },
+  "blog_post": {
+    "back_to_blog": "Powrót do wszystkich artykułów"
   },
   "blog": {
     "recent-changes-polish-corporate-governance": {
       "title": "Ostatnie zmiany w polskim ładzie korporacyjnym",
-      "excerpt": "Przegląd najnowszych nowelizacji Kodeksu spółek handlowych i ich wpływu na ład korporacyjny."
+      "excerpt": "Przegląd najnowszych nowelizacji Kodeksu spółek handlowych i ich wpływu na ład korporacyjny.",
+      "content": {
+        "p1": "Kodeks spółek handlowych (KSH) przeszedł ostatnio istotne zmiany, wprowadzając nowe narzędzia i obowiązki dla organów spółek. Zmiany te mają na celu zwiększenie przejrzystości, wzmocnienie nadzoru właścicielskiego oraz sformalizowanie funkcjonowania grup kapitałowych.",
+        "p2": "Dla zarządów kluczowe zmiany obejmują jaśniejsze zdefiniowanie obowiązku lojalności oraz zasady biznesowej oceny sytuacji (business judgment rule), tworząc bezpieczną przystań dla decyzji podejmowanych w ramach rozsądnego ryzyka gospodarczego. Rady nadzorcze zyskują nowe uprawnienia, w tym możliwość żądania określonych informacji od zarządu oraz powołania doradcy do zbadania spraw spółki.",
+        "h3_1": "Kluczowe wnioski dla spółek:",
+        "p3": "Reformy te wymagają od spółek przeglądu i potencjalnej aktualizacji swoich wewnętrznych regulacji oraz praktyk ładu korporacyjnego. Kluczowe kwestie do rozważenia to:",
+        "li1": "Dostosowanie umów spółek do nowych uprawnień rady nadzorczej.",
+        "li2": "Szkolenia dla członków organów w zakresie nowych obowiązków i odpowiedzialności.",
+        "p4": "Wprowadzenie sformalizowanego prawa grup spółek (prawo holdingowe) to kolejny kamień milowy reformy. Pozwala ono spółkom dominującym wydawać wiążące polecenia spółkom zależnym, ale jednocześnie ustanawia mechanizmy ochrony interesów spółki zależnej, jej wierzycieli i wspólników mniejszościowych.",
+        "quote": "Zmiany te stanowią ważny krok w kierunku dostosowania polskiego prawa spółek do nowoczesnych standardów europejskich, ale stanowią również wyzwanie dla firm, aby szybko się do nich dostosować.",
+        "p5": "Nasza kancelaria aktywnie doradza klientom w nawigacji po tych nowych przepisach, aby zapewnić pełną zgodność i wykorzystać nowe możliwości, jakie one stwarzają. Zapraszamy do kontaktu w celu uzyskania szczegółowej konsultacji na temat wpływu tych zmian na Państwa działalność."
+      }
     },
     "navigating-ma-transactions-poland": {
       "title": "Poruszanie się po transakcjach M&A w Polsce: Przewodnik prawny",
-      "excerpt": "Kluczowe zagadnienia prawne dla pomyślnego poruszania się po krajobrazie fuzji i przejęć w Polsce."
+      "excerpt": "Kluczowe zagadnienia prawne dla pomyślnego poruszania się po krajobrazie fuzji i przejęć w Polsce.",
+      "content": {
+        "p1": "Polski rynek fuzji i przejęć (M&A) pozostaje silny, przyciągając zarówno inwestorów strategicznych, jak i finansowych. Jednak przeprowadzenie transakcji wymaga starannego planowania i wykonania prawnego, od wstępnego badania due diligence po integrację potransakcyjną. Zrozumienie lokalnych niuansów prawnych jest kluczowe dla sukcesu.",
+        "p2": "Proces due diligence w Polsce jest kompleksowy i obejmuje aspekty korporacyjne, finansowe, podatkowe, pracownicze i regulacyjne. Wczesne zidentyfikowanie potencjalnych ryzyk, takich jak niepewny stan prawny nieruchomości czy toczące się spory, pozwala na ich odpowiednie złagodzenie w dokumentach transakcyjnych.",
+        "h3_1": "Struktura transakcji:",
+        "p3": "Transakcje mogą być strukturyzowane jako transakcja sprzedaży aktywów (asset deal) lub udziałów (share deal). Wybór ma istotne implikacje podatkowe i w zakresie odpowiedzialności:",
+        "li1": "Share Deal: Nabywca przejmuje spółkę celową wraz ze wszystkimi jej istniejącymi zobowiązaniami. Jest to często prostsze, ale niesie ze sobą większe ryzyko.",
+        "li2": "Asset Deal: Nabywca nabywa określone aktywa i zobowiązania, co zapewnia czystszy transfer, ale często wiąże się z bardziej skomplikowanymi procedurami przeniesienia.",
+        "p4": "Oświadczenia i zapewnienia (representations and warranties) są intensywnie negocjowaną częścią umowy sprzedaży (SPA). Na polskim rynku coraz częściej stosuje się ubezpieczenia W&I (Warranty & Indemnity) w celu zniwelowania różnic w oczekiwaniach sprzedającego i kupującego co do odpowiedzialności.",
+        "quote": "Dobrze skonstruowana umowa SPA z jasnymi oświadczeniami, zapewnieniami i klauzulami odszkodowawczymi jest podstawą udanej transakcji M&A.",
+        "p5": "Zgody regulacyjne, na przykład od Urzędu Ochrony Konkurencji i Konsumentów (UOKiK), mogą być wymagane w zależności od obrotów zaangażowanych stron. Wczesne zaplanowanie tych zgód jest niezbędne, aby uniknąć opóźnień. Nasz zespół ma bogate doświadczenie w prowadzeniu klientów przez każdy etap procesu M&A w Polsce."
+      }
     },
     "employment-law-update-remote-work": {
       "title": "Aktualizacja prawa pracy: Nowe regulacje dotyczące pracy zdalnej w Polsce",
-      "excerpt": "Zrozumienie nowych ram prawnych dla modeli pracy zdalnej i hybrydowej w Polsce."
+      "excerpt": "Zrozumienie nowych ram prawnych dla modeli pracy zdalnej i hybrydowej w Polsce.",
+      "content": {
+        "p1": "Pandemia COVID-19 przyspieszyła adaptację pracy zdalnej, a polskie prawo nadrobiło zaległości, wprowadzając do Kodeksu pracy stałe ramy prawne dla tej formy pracy. Nowe przepisy zastępują dotychczasowe środki tymczasowe i ustanawiają jasne zasady dla pracodawców i pracowników.",
+        "p2": "Zgodnie z nowym prawem, praca zdalna musi być uzgodniona między pracodawcą a pracownikiem, przy zawieraniu umowy o pracę lub w trakcie zatrudnienia. Pracodawca jest teraz wyraźnie zobowiązany do zapewnienia niezbędnych materiałów i narzędzi, pokrycia kosztów energii elektrycznej i usług telekomunikacyjnych oraz zapewnienia odpowiednich standardów BHP.",
+        "h3_1": "Obowiązki pracodawcy:",
+        "p3": "Kluczowe obowiązki dla pracodawców wdrażających pracę zdalną obejmują:",
+        "li1": "Ustanowienie regulaminu pracy zdalnej w porozumieniu ze związkami zawodowymi lub przedstawicielami pracowników.",
+        "li2": "Pokrycie kosztów w formie ryczałtu lub ekwiwalentu, który jest zwolniony z podatku dla pracownika.",
+        "p4": "Przepisy przyznają również niektórym grupom pracowników, takim jak rodzice dzieci do lat 4, prawo do wnioskowania o pracę zdalną, przy czym odmowa pracodawcy wymaga uzasadnienia. Ponadto pracodawcy mogą teraz przeprowadzać szkolenia BHP online i mają prawo do przeprowadzania kontroli w miejscu wykonywania pracy zdalnej, po uprzednim uzgodnieniu z pracownikiem.",
+        "quote": "Nowe ramy prawne zapewniają bardzo potrzebną pewność prawną, ale wymagają od pracodawców sformalizowania swoich polityk i procedur dotyczących pracy zdalnej.",
+        "p5": "Zalecamy wszystkim pracodawcom przegląd obecnych praktyk pracy zdalnej w celu zapewnienia ich zgodności z nowymi przepisami Kodeksu pracy. Nasz zespół prawa pracy jest do dyspozycji, aby pomóc w przygotowaniu wymaganej dokumentacji i doradzić w zakresie strategii wdrożeniowych."
+      }
+    },
+    "understanding-gdpr-in-poland": {
+      "title": "Zrozumieć RODO w Polsce: 5 lat później",
+      "excerpt": "Spojrzenie na egzekwowanie RODO w Polsce i kluczowe wyzwania dla firm w zakresie zgodności.",
+      "content": {
+          "p1": "Pięć lat po wejściu w życie Ogólnego Rozporządzenia o Ochronie Danych (RODO), jego wpływ na polski krajobraz biznesowy jest niezaprzeczalny. Polski Urząd Ochrony Danych Osobowych (UODO) aktywnie egzekwuje przepisy, nakładając znaczące kary i podkreślając znaczenie praw osób, których dane dotyczą.",
+          "p2": "Jedną z najczęstszych pułapek w zakresie zgodności dla firm w Polsce pozostaje prawidłowa obsługa wniosków o dostęp do danych (DSAR). Firmy często mają trudności z dotrzymaniem krótkiego, miesięcznego terminu i zakresem informacji do przekazania. Innym kluczowym obszarem zainteresowania UODO jest podstawa prawna przetwarzania, w szczególności prawidłowe stosowanie zgody w porównaniu z uzasadnionym interesem.",
+          "h3_1": "Kluczowe trendy w egzekwowaniu prawa:",
+          "p3": "Analiza decyzji UODO wskazuje na koncentrację na:",
+          "li1": "Bezpieczeństwie danych: Kary zostały nałożone za niewystarczające środki techniczne i organizacyjne prowadzące do naruszeń ochrony danych.",
+          "li2": "Przejrzystości: Brak jasnych informacji przekazywanych osobom, których dane dotyczą, na temat przetwarzania ich danych.",
+          "p4": "Koncepcja 'podejścia opartego na ryzyku' jest centralnym elementem RODO, jednak wiele organizacji wciąż ma problemy z wdrożeniem skutecznych ocen skutków dla ochrony danych (DPIA) dla działań przetwarzania o wysokim ryzyku. Prawidłowa dokumentacja wszystkich czynności przetwarzania (ROPA) to kolejny obszar, w którym firmy często zawodzą podczas audytów.",
+          "quote": "Zgodność z RODO to nie jednorazowy projekt, ale ciągły proces oceny, wdrażania i przeglądu.",
+          "p5": "W przyszłości spodziewamy się, że UODO zwiększy swoje zainteresowanie wykorzystaniem nowych technologii, takich jak sztuczna inteligencja, oraz złożonością międzynarodowych transferów danych. Firmy muszą pozostać czujne, regularnie przeglądać swoje polityki ochrony danych i promować kulturę prywatności w swojej organizacji. Nasz zespół oferuje kompleksowe audyty RODO i usługi doradcze, aby pomóc Państwu zachować zgodność."
+      }
+    },
+    "real-estate-investment-trends-warsaw": {
+        "title": "Trendy inwestycyjne na rynku nieruchomości w Warszawie",
+        "excerpt": "Analiza kluczowych czynników i możliwości na dynamicznym rynku nieruchomości w Warszawie, od PRS po logistykę.",
+        "content": {
+            "p1": "Warszawski rynek nieruchomości pozostaje gorącym punktem dla inwestycji krajowych i zagranicznych, wykazując odporność i zdolność adaptacji. Podczas gdy sektor biurowy stoi przed nowymi wyzwaniami w erze post-pandemicznej, inne sektory, takie jak logistyka i sektor najmu instytucjonalnego (PRS), doświadczają znacznego wzrostu.",
+            "p2": "Rynek logistyczny i magazynowy kwitnie, napędzany przez wzrost e-commerce i zapotrzebowanie na nowoczesne centra dystrybucyjne w pobliżu dużych ośrodków miejskich. Inwestorzy są szczególnie zainteresowani obiektami logistyki 'ostatniej mili', które mogą efektywnie obsługiwać dużą bazę konsumentów w Warszawie. Popyt ten podnosi stawki czynszu i wartości nieruchomości w kluczowych lokalizacjach wokół miasta.",
+            "h3_1": "Wzrost Sektora Najmu Instytucjonalnego (PRS):",
+            "p3": "Innym sektorem zyskującym ogromną popularność jest PRS. Kluczowe czynniki napędzające ten trend to:",
+            "li1": "Zmiany demograficzne i preferencje stylu życia, z większą liczbą młodych profesjonalistów poszukujących elastycznych, wysokiej jakości mieszkań na wynajem.",
+            "li2": "Wyzwania związane z dostępnością mieszkań, które skłaniają więcej osób do wynajmu zamiast zakupu.",
+            "p4": "Inwestorzy instytucjonalni coraz częściej realizują duże projekty mieszkaniowe na wynajem, oferujące profesjonalne zarządzanie i szereg udogodnień. Z prawnego punktu widzenia projekty te wymagają starannego ustrukturyzowania, zwłaszcza w zakresie planowania przestrzennego, pozwoleń na budowę i umów najmu, które równoważą zwroty dla inwestorów z prawami najemców.",
+            "quote": "Dywersyfikacja warszawskiego rynku nieruchomości, w szczególności wzrost PRS i logistyki, stwarza ekscytujące nowe możliwości dla doświadczonych inwestorów.",
+            "p5": "Tymczasem rynek biurowy dostosowuje się do modeli pracy hybrydowej, z rosnącym zapotrzebowaniem na elastyczne, wysokiej jakości powierzchnie, które priorytetowo traktują współpracę i dobre samopoczucie pracowników. Starsze budynki są idealnymi kandydatami do modernizacji i ulepszeń skoncentrowanych na ESG, aby sprostać nowym oczekiwaniom najemców. Nasz zespół ds. nieruchomości zapewnia kompleksowe wsparcie prawne dla inwestorów we wszystkich sektorach polskiego rynku nieruchomości."
+        }
+    },
+    "cross-border-litigation-challenges": {
+        "title": "Kluczowe wyzwania w sporach transgranicznych w UE",
+        "excerpt": "Nawigacja w zakresie jurysdykcji, prawa właściwego i wykonywania orzeczeń w kontekście międzynarodowym.",
+        "content": {
+            "p1": "Wraz z postępującą globalizacją biznesu, spory transgraniczne stają się coraz częstsze. Dla firm działających w Unii Europejskiej istnieje jednolity system prawny, jednak poruszanie się po nim stwarza wyjątkowe wyzwania związane z jurysdykcją, prawem właściwym i wykonywaniem orzeczeń.",
+            "p2": "Pierwszą przeszkodą w każdej sprawie transgranicznej jest ustalenie, sądy którego państwa mają jurysdykcję. Rozporządzenie Bruksela I bis generalnie stanowi, że pozwanego należy pozwać w kraju jego miejsca zamieszkania. Istnieją jednak kluczowe wyjątki, na przykład w sprawach dotyczących umów (miejsce wykonania zobowiązania) lub deliktów (miejsce, w którym nastąpiło zdarzenie wywołujące szkodę).",
+            "h3_1": "Ustalanie prawa właściwego:",
+            "p3": "Po ustaleniu jurysdykcji sąd musi określić, prawo materialne którego państwa ma zastosowanie. Rozporządzenia Rzym I i Rzym II regulują ten wybór prawa odpowiednio dla zobowiązań umownych i pozaumownych. Kluczowe zasady obejmują:",
+            "li1": "Autonomia stron: Strony umowy mają generalnie swobodę wyboru prawa, które będzie regulować ich umowę.",
+            "li2": "Reguły domyślne: W przypadku braku wyboru, stosuje się szczegółowe zasady, takie jak prawo zwykłego pobytu sprzedawcy w umowie sprzedaży towarów.",
+            "p4": "Być może najważniejszą zaletą prowadzenia sporów w UE jest uproszczona procedura uznawania i wykonywania orzeczeń. Orzeczenie wydane w jednym państwie członkowskim jest generalnie uznawane i wykonalne we wszystkich innych państwach członkowskich bez żadnej specjalnej procedury, co jest zasadą ustanowioną przez rozporządzenie Bruksela I bis. Pozwala to uniknąć długotrwałych i kosztownych postępowań o stwierdzenie wykonalności (exequatur).",
+            "quote": "Skuteczne zarządzanie sporami transgranicznymi wymaga głębokiego zrozumienia wzajemnego oddziaływania różnych rozporządzeń UE i krajowych przepisów proceduralnych.",
+            "p5": "Pomimo zharmonizowanych ram prawnych, pozostają praktyczne wyzwania, w tym doręczanie dokumentów, przeprowadzanie dowodów za granicą i bariery językowe. Nasz zespół procesowy ma bogate doświadczenie w koordynowaniu i zarządzaniu złożonymi sporami wielojurysdykcyjnymi, zapewniając ochronę interesów naszych klientów ponad granicami."
+        }
     }
   },
-  "seo_analyzer": {
-    "page_title": "Analizator SEO AI",
-    "page_subtitle": "Wklej treść swojego wpisu na blogu poniżej, aby uzyskać sugestie dotyczące ulepszeń SEO oparte na AI.",
-    "page_description": "Użyj naszego Analizatora SEO opartego na AI, aby uzyskać natychmiastową informację zwrotną i sugestie dotyczące poprawy rankingu Twojego wpisu na blogu w wyszukiwarkach. Zoptymalizuj swoją treść dla lepszej widoczności.",
-    "placeholder": "Wklej tutaj treść swojego wpisu na blogu...",
-    "button_text": "Analizuj SEO",
-    "button_loading": "Analizowanie...",
-    "results_title": "Sugestie Ulepszeń SEO",
-    "results_subtitle": "Oto sugestie wygenerowane przez AI w celu poprawy SEO Twojej treści.",
-    "error_title": "Analiza nie powiodła się",
-    "error_content": "Nie mogliśmy przeanalizować treści. Proszę spróbować ponownie."
+  "contact_page": {
+    "page_title": "Kontakt",
+    "page_subtitle": "Jesteśmy tutaj, aby pomóc. Skontaktuj się z nami w celu konsultacji lub zapytania. Nasz zespół jest gotów zapewnić Ci potrzebne wsparcie prawne.",
+    "form_title": "Wyślij nam wiadomość",
+    "details_title": "Nasze Biuro",
+    "address_title": "Adres",
+    "phone_title": "Telefon",
+    "email_title": "Email",
+    "form_label_name": "Twoje Imię i Nazwisko",
+    "form_placeholder_name": "np. Jan Kowalski",
+    "form_label_email": "Twój Email",
+    "form_placeholder_email": "np. jan.kowalski@example.com",
+    "form_label_subject": "Temat",
+    "form_placeholder_subject": "np. Zapytanie o Prawo Korporacyjne",
+    "form_label_message": "Twoja Wiadomość",
+    "form_placeholder_message": "Proszę opisać swoje potrzeby prawne...",
+    "form_button_submit": "Wyślij Wiadomość",
+    "toast_success_title": "Wiadomość Wysłana!",
+    "toast_success_description": "Dziękujemy za kontakt. Odpowiemy wkrótce.",
+    "validation": {
+      "name_required": "Imię i nazwisko jest wymagane.",
+      "email_invalid": "Nieprawidłowy adres email.",
+      "subject_required": "Temat jest wymagany.",
+      "message_required": "Wiadomość musi mieć co najmniej 10 znaków."
+    }
   }
 }

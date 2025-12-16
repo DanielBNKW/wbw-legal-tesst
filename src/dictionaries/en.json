@@ -6,7 +6,6 @@
     "team": "Team",
     "blog": "Blog",
     "contact": "Contact",
-    "seo_analyzer": "SEO Analyzer",
     "consultation": "Consultation"
   },
   "footer": {
@@ -52,6 +51,20 @@
       "cta": "Schedule Consultation"
     }
   },
+  "about": {
+    "page_title": "About WBW Legal",
+    "page_subtitle": "Forging a Legacy of Legal Excellence and Client Trust in Poland.",
+    "history_title": "Our Story: A Commitment to Excellence",
+    "history_content_p1": "Founded in 2018 by Władysław Bieńkowski, a visionary lawyer with a passion for justice and a deep understanding of the Polish legal system, WBW Legal was born from a desire to provide a new standard of legal service in Warsaw.",
+    "history_content_p2": "From our initial focus on corporate law, we have grown into a multi-disciplinary firm, recognized by Legal 500 for our work in litigation, M&A, and international law. Our growth is a testament to our unwavering commitment to our clients' success.",
+    "values_title": "Our Core Values",
+    "value1_title": "Integrity",
+    "value1_desc": "We uphold the highest ethical standards, ensuring transparency and trust in all our client relationships.",
+    "value2_title": "Excellence",
+    "value2_desc": "We are committed to delivering exceptional quality in every aspect of our legal work, from strategy to execution.",
+    "value3_title": "Global Outlook",
+    "value3_desc": "We combine our deep local expertise with a broad international perspective to navigate complex cross-border issues."
+  },
   "services": {
     "page_title": "Comprehensive Legal Services in Warsaw",
     "page_subtitle": "From corporate structuring to complex litigation, we cover all your legal needs.",
@@ -88,41 +101,148 @@
       "description": "Drafting, reviewing, and negotiating a wide range of commercial contracts to protect our clients' interests."
     }
   },
+  "team_page": {
+    "page_title": "Meet Our Experts",
+    "page_subtitle": "A dedicated team of legal professionals combining experience, innovation, and a commitment to client success.",
+    "view_linkedin": "View LinkedIn Profile"
+  },
   "team": {
     "wladyslaw-bienkowski": {
-      "title": "Founder & Managing Partner"
+      "title": "Founder & Managing Partner",
+      "bio": "Władysław is a renowned expert in corporate and M&A law, with over 20 years of experience. He is recognized by Legal 500 as a leading lawyer in Poland. He founded WBW Legal to create a client-focused firm that delivers results."
     },
     "agata-jeszczyna": {
-      "title": "Senior Associate"
+      "title": "Senior Associate",
+      "bio": "Agata specializes in commercial litigation and international arbitration. She has successfully represented clients in numerous high-stakes disputes before Polish courts and international arbitral tribunals. She is fluent in Polish and English."
     },
     "natalia-tymoshenko": {
-      "title": "Associate"
+      "title": "Associate",
+      "bio": "Natalia focuses on employment and immigration law. She provides ongoing legal support to corporate clients on all matters related to employing Polish and foreign workers. She is fluent in Polish, Russian, and English."
     }
+  },
+  "blog_page": {
+    "page_title": "Legal Insights",
+    "page_subtitle": "Explore our latest articles, analyses, and commentaries on key legal developments in Poland and beyond."
+  },
+  "blog_post": {
+    "back_to_blog": "Back to all articles"
   },
   "blog": {
     "recent-changes-polish-corporate-governance": {
       "title": "Recent Changes in Polish Corporate Governance",
-      "excerpt": "An overview of the latest amendments to the Polish Commercial Companies Code and their impact on corporate governance."
+      "excerpt": "An overview of the latest amendments to the Polish Commercial Companies Code and their impact on corporate governance.",
+      "content": {
+        "p1": "The Polish Commercial Companies Code (CCC) has recently undergone significant amendments, introducing new tools and obligations for corporate bodies. These changes aim to enhance transparency, strengthen shareholder supervision, and formalize the functioning of holding structures.",
+        "p2": "For management boards, the key changes include a clearer definition of the duty of loyalty and the business judgment rule, providing a safe harbor for decisions made within reasonable business risk. Supervisory boards gain new powers, including the ability to request specific information from the management board and to appoint an advisor to examine company matters.",
+        "h3_1": "Key takeaways for companies:",
+        "p3": "These reforms require companies to review and potentially update their internal regulations and corporate governance practices. Key considerations include:",
+        "li1": "Adapting articles of association to the new supervisory board powers.",
+        "li2": "Training for board members on the new duties and responsibilities.",
+        "p4": "The introduction of a formal 'group of companies' law (holding law) is another cornerstone of the reform. It allows parent companies to issue binding instructions to subsidiaries, but also establishes mechanisms to protect the interests of the subsidiary, its creditors, and minority shareholders.",
+        "quote": "These changes represent a major step towards aligning Polish corporate law with modern European standards, but they also present a challenge for companies to adapt swiftly.",
+        "p5": "Our firm is actively advising clients on navigating these new regulations to ensure full compliance and leverage the new opportunities they present. Feel free to contact us for a detailed consultation on how these changes affect your business."
+      }
     },
     "navigating-ma-transactions-poland": {
       "title": "Navigating M&A Transactions in Poland: A Legal Guide",
-      "excerpt": "Key legal considerations for successfully navigating the mergers and acquisitions landscape in Poland."
+      "excerpt": "Key legal considerations for successfully navigating the mergers and acquisitions landscape in Poland.",
+      "content": {
+        "p1": "Poland's M&A market remains robust, attracting both strategic and financial investors. However, navigating a transaction requires careful legal planning and execution, from initial due diligence to post-merger integration. Understanding the local legal nuances is crucial for success.",
+        "p2": "The due diligence process in Poland is comprehensive, covering corporate, financial, tax, employment, and regulatory aspects. Identifying potential risks early on, such as uncertain real estate titles or pending litigation, allows for proper mitigation in the transaction documents.",
+        "h3_1": "Structuring the Deal:",
+        "p3": "Transactions can be structured as either an asset deal or a share deal. The choice has significant tax and liability implications:",
+        "li1": "Share Deal: The buyer acquires the target company with all its existing liabilities. This is often simpler but carries more inherent risk.",
+        "li2": "Asset Deal: The buyer acquires specific assets and liabilities, offering a cleaner transfer but often involving more complex transfer procedures.",
+        "p4": "Representations and warranties (R&W) are a heavily negotiated part of the sale and purchase agreement (SPA). In the Polish market, it's increasingly common to see W&I (Warranty & Indemnity) insurance being used to bridge the gap between buyer and seller expectations on liability.",
+        "quote": "A well-structured SPA with clear R&W and indemnification clauses is the bedrock of a successful M&A transaction.",
+        "p5": "Regulatory approvals, such as from the Office of Competition and Consumer Protection (UOKiK), may be required depending on the turnover of the parties involved. Planning for these approvals early in the process is essential to avoid delays. Our team has extensive experience guiding clients through every stage of the M&A process in Poland."
+      }
     },
     "employment-law-update-remote-work": {
       "title": "Employment Law Update: New Regulations for Remote Work in Poland",
-      "excerpt": "Understanding the new legal framework for remote and hybrid work models in Poland."
+      "excerpt": "Understanding the new legal framework for remote and hybrid work models in Poland.",
+      "content": {
+        "p1": "The COVID-19 pandemic accelerated the adoption of remote work, and Polish law has now caught up by introducing a permanent legal framework for it in the Labour Code. These new regulations replace the temporary measures and establish clear rules for employers and employees.",
+        "p2": "Under the new law, remote work must be agreed upon between the employer and employee, either at the time of concluding the employment contract or during employment. The employer is now explicitly obligated to provide necessary materials and tools, cover the costs of electricity and telecommunication services, and ensure proper health and safety standards are met.",
+        "h3_1": "Employer Obligations:",
+        "p3": "Key duties for employers implementing remote work include:",
+        "li1": "Establishing remote work regulations in consultation with trade unions or employee representatives.",
+        "li2": "Covering costs, either as a lump sum or an equivalent, which is tax-exempt for the employee.",
+        "p4": "The regulations also grant certain employee groups, such as parents of children under 4, the right to request remote work, with the employer's refusal requiring justification. Furthermore, employers can now conduct health and safety training online and have the right to carry out inspections at the remote work location, subject to prior agreement with the employee.",
+        "quote": "The new framework provides much-needed legal certainty but requires employers to formalize their remote work policies and procedures.",
+        "p5": "We recommend all employers review their current remote work practices to ensure they align with the new Labour Code provisions. Our employment law team is available to assist with drafting the required documentation and advising on implementation strategies."
+      }
+    },
+    "understanding-gdpr-in-poland": {
+      "title": "Understanding GDPR in Poland: 5 Years On",
+      "excerpt": "A look at the enforcement of GDPR in Poland and key compliance challenges for businesses.",
+      "content": {
+          "p1": "Five years after the General Data Protection Regulation (GDPR) came into effect, its impact on the Polish business landscape is undeniable. The Polish Personal Data Protection Office (UODO) has been active in its enforcement, issuing significant fines and emphasizing the importance of data subject rights.",
+          "p2": "One of the most common compliance pitfalls for companies in Poland remains the proper handling of data subject access requests (DSARs). Businesses often struggle with the short one-month deadline and the scope of information to be provided. Another key area of focus for UODO has been the legal basis for processing, particularly the correct use of consent versus legitimate interest.",
+          "h3_1": "Key Enforcement Trends:",
+          "p3": "Analysis of UODO's decisions reveals a focus on:",
+          "li1": "Data security: Fines have been imposed for insufficient technical and organizational measures leading to data breaches.",
+          "li2": "Transparency: Lack of clear information provided to data subjects about the processing of their data.",
+          "p4": "The concept of 'risk-based approach' is central to GDPR, yet many organizations still struggle to implement effective data protection impact assessments (DPIAs) for high-risk processing activities. Proper documentation of all data processing activities (ROPA) is another area where companies often fall short during audits.",
+          "quote": "GDPR compliance is not a one-off project, but an ongoing process of assessment, implementation, and review.",
+          "p5": "As we move forward, we anticipate UODO will increase its focus on the use of new technologies like AI and the complexities of international data transfers. Businesses must remain vigilant, regularly review their data protection policies, and foster a culture of privacy within their organization. Our team offers comprehensive GDPR audits and advisory services to help you stay compliant."
+      }
+    },
+    "real-estate-investment-trends-warsaw": {
+        "title": "Real Estate Investment Trends in Warsaw",
+        "excerpt": "An analysis of the key drivers and opportunities in Warsaw's dynamic real estate market, from PRS to logistics.",
+        "content": {
+            "p1": "Warsaw's real estate market continues to be a hotspot for international and domestic investment, demonstrating resilience and adaptability. While the office sector faces new challenges in the post-pandemic era, other sectors like logistics and the Private Rented Sector (PRS) are experiencing significant growth.",
+            "p2": "The logistics and warehouse market is booming, driven by the surge in e-commerce and the need for modern distribution hubs near major urban centers. Investors are particularly interested in 'last-mile' logistics facilities that can serve Warsaw's large consumer base efficiently. This demand is pushing up rental rates and property values in key locations around the city.",
+            "h3_1": "The Rise of the Private Rented Sector (PRS):",
+            "p3": "Another sector gaining massive traction is PRS. Key factors driving this trend include:",
+            "li1": "Changing demographics and lifestyle preferences, with more young professionals seeking flexible, high-quality rental accommodation.",
+            "li2": "Housing affordability challenges, which are pushing more people towards renting rather than buying.",
+            "p4": "Institutional investors are increasingly developing large-scale, purpose-built rental projects that offer professional management and a range of amenities. From a legal standpoint, these projects require careful structuring, particularly concerning zoning, construction permits, and tenancy agreements that balance investor returns with tenant rights.",
+            "quote": "The diversification of Warsaw's real estate market, particularly the growth of PRS and logistics, presents exciting new opportunities for savvy investors.",
+            "p5": "Meanwhile, the office market is adapting to hybrid work models, with a growing demand for flexible, high-quality spaces that prioritize collaboration and employee well-being. Older buildings are prime candidates for refurbishment and ESG-focused upgrades to meet new tenant expectations. Our real estate team provides end-to-end legal support for investors across all sectors of the Polish property market."
+        }
+    },
+    "cross-border-litigation-challenges": {
+        "title": "Key Challenges in Cross-Border Litigation within the EU",
+        "excerpt": "Navigating jurisdiction, applicable law, and enforcement of judgments in a multi-national context.",
+        "content": {
+            "p1": "With the increasing globalization of business, cross-border disputes are becoming more common. For companies operating within the European Union, a unified legal framework exists, yet navigating it presents unique challenges related to jurisdiction, applicable law, and the enforcement of judgments.",
+            "p2": "The first hurdle in any cross-border case is determining which country's courts have jurisdiction. The Brussels I bis Regulation generally provides that a defendant should be sued in their country of domicile. However, there are crucial exceptions, such as for matters relating to contracts (place of performance) or torts (place where the harmful event occurred).",
+            "h3_1": "Determining Applicable Law:",
+            "p3": "Once jurisdiction is established, the court must determine which country's substantive law applies. The Rome I and Rome II Regulations govern this choice of law for contractual and non-contractual obligations, respectively. Key principles include:",
+            "li1": "Party Autonomy: Parties to a contract are generally free to choose the law that governs their agreement.",
+            "li2": "Default Rules: In the absence of a choice, specific rules apply, such as the law of the seller's habitual residence in a contract for the sale of goods.",
+            "p4": "Perhaps the most significant advantage of litigating within the EU is the streamlined process for the recognition and enforcement of judgments. A judgment given in one Member State is generally recognizable and enforceable in all other Member States without any special procedure, a principle established by the Brussels I bis Regulation. This avoids the need for lengthy and costly exequatur proceedings.",
+            "quote": "Effective management of cross-border litigation requires a deep understanding of the interplay between various EU regulations and national procedural laws.",
+            "p5": "Despite the harmonized framework, practical challenges remain, including service of documents, taking of evidence abroad, and language barriers. Our litigation team has extensive experience in coordinating and managing complex multi-jurisdictional disputes, ensuring our clients' interests are protected across borders."
+        }
     }
   },
-  "seo_analyzer": {
-    "page_title": "AI SEO Analyzer",
-    "page_subtitle": "Paste your blog post content below to get AI-powered SEO improvement suggestions.",
-    "page_description": "Use our AI-powered SEO Analyzer to get instant feedback and suggestions to improve your blog post's search engine ranking. Optimize your content for better visibility.",
-    "placeholder": "Paste your blog post content here...",
-    "button_text": "Analyze SEO",
-    "button_loading": "Analyzing...",
-    "results_title": "SEO Improvement Suggestions",
-    "results_subtitle": "Here are some AI-generated suggestions to improve your content's SEO.",
-    "error_title": "Analysis Failed",
-    "error_content": "We couldn't analyze the content. Please try again."
+  "contact_page": {
+    "page_title": "Contact Us",
+    "page_subtitle": "We are here to help. Reach out to us for a consultation or inquiry. Our team is ready to provide you with the expert legal support you need.",
+    "form_title": "Send Us a Message",
+    "details_title": "Our Office",
+    "address_title": "Address",
+    "phone_title": "Phone",
+    "email_title": "Email",
+    "form_label_name": "Your Name",
+    "form_placeholder_name": "e.g. John Doe",
+    "form_label_email": "Your Email",
+    "form_placeholder_email": "e.g. john.doe@example.com",
+    "form_label_subject": "Subject",
+    "form_placeholder_subject": "e.g. Inquiry about Corporate Law",
+    "form_label_message": "Your Message",
+    "form_placeholder_message": "Please describe your legal needs...",
+    "form_button_submit": "Send Message",
+    "toast_success_title": "Message Sent!",
+    "toast_success_description": "Thank you for contacting us. We will get back to you shortly.",
+    "validation": {
+      "name_required": "Name is required.",
+      "email_invalid": "Invalid email address.",
+      "subject_required": "Subject is required.",
+      "message_required": "Message must be at least 10 characters."
+    }
   }
 }

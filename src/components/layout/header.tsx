@@ -1,12 +1,11 @@
 import Link from 'next/link';
 import { Button } from '@/components/ui/button';
 import { Sheet, SheetContent, SheetTrigger } from '@/components/ui/sheet';
-import { Menu, Search, Briefcase } from 'lucide-react';
+import { Menu, Briefcase } from 'lucide-react';
 import { LanguageSwitcher } from './language-switcher';
 import { Logo } from '../logo';
 import { type Dictionary } from '@/i18n/get-dictionary';
 import { type Locale } from '@/i18n';
-import { cn } from '@/lib/utils';
 
 type NavLink = {
   href: string;
@@ -22,7 +21,6 @@ export function Header({ lang, dictionary }: { lang: Locale; dictionary: Diction
     { href: `/${lang}/zespol`, label: navigation.team },
     { href: `/${lang}/blog`, label: navigation.blog },
     { href: `/${lang}/kontakt`, label: navigation.contact },
-    { href: `/${lang}/seo-analyzer`, label: navigation.seo_analyzer },
   ];
 
   return (

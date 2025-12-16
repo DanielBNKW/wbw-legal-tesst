@@ -95,6 +95,12 @@
       "description": "A gavel and scales of justice on a desk",
       "imageUrl": "https://images.unsplash.com/photo-1697237089826-331838962a04?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxsZWdhbCUyMGp1c3RpY2V8ZW58MHx8fHwxNzY1NzQ3NjE0fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "legal justice"
+    },
+    {
+      "id": "warsaw-map",
+      "description": "A stylized map showing a location in Warsaw",
+      "imageUrl": "https://images.unsplash.com/photo-1696271333333-2a2491b29a28?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHx3YXJzYXclMjBtYXB8ZW58MHx8fHwxNzY2MDY0NTM0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "warsaw map"
     }
   ]
 }
