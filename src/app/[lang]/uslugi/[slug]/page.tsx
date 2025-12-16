@@ -115,7 +115,7 @@ export default async function ServicePage({ params }: { params: { slug: string, 
               {dictionary.home.cta_banner.text}
             </p>
             <Button asChild size="lg" className="mt-8" style={{backgroundColor: "hsl(var(--accent))", color: "hsl(var(--accent-foreground))"}}>
-              <Link href={`/${lang}/kontakt`}>{dictionary.home.cta_banner.cta}</Link>
+              <Link href={`/${params.lang}/kontakt`}>{dictionary.home.cta_banner.cta}</Link>
             </Button>
         </div>
       </section>
