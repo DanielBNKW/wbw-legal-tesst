@@ -39,6 +39,12 @@ const nextConfig: NextConfig = {
         hostname: 'focusonbusiness.eu',
         port: '',
         pathname: '/**',
+      },
+      {
+        protocol: 'https',
+        hostname: 'i.imgur.com',
+        port: '',
+        pathname: '/**',
       }
     ],
   },
